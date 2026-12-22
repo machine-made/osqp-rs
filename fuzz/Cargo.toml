@@ -1,0 +1,40 @@
+# SPDX-License-Identifier: Apache-2.0
+[package]
+name = "osqp-fuzz"
+version = "0.0.1"
+edition = "2024"
+rust-version = "1.99.1"
+publish = false
+license = "Apache-2.0"
+description = "Fuzz targets for the case reader, CSC construction, AMD ordering, and the solver"
+
+[package.metadata]
+cargo-fuzz = true
+
+[dependencies]
+osqp-rs = { path = "..", features = ["internals"] }
+# The fuzzer passes each input as a byte slice.
+libfuzzer-sys = "0.4"
+
+[workspace]
+members = ["."]
+
+[[bin]]
+name = "read_case"
+path = "fuzz_targets/read_case.rs"
+
+[[bin]]
+name = "csc_new"
+path = "fuzz_targets/csc_matrix.rs"
+
+[[bin]]
+name = "amd_order"
+path = "fuzz_targets/amd_order.rs"
+
+[[bin]]
+name = "solve"
+path = "fuzz_targets/solve.rs"
+
+[[bin]]
+name = "solve_calls"
+path = "fuzz_targets/solve_calls.rs"

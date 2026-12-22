@@ -1,0 +1,345 @@
+{
+  "results": {
+    "cases": 742,
+    "failures": 0,
+    "routines": {
+      "amd_l1": {
+        "builds": 2,
+        "cases": 702,
+        "failures": 0,
+        "outputs": {
+          "info": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 28080
+          },
+          "len": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 126320
+          },
+          "p": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 126320
+          },
+          "pinv": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 126320
+          },
+          "s": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 7860048
+          }
+        },
+        "rejected_patterns": 0
+      },
+      "amd_l2": {
+        "builds": 2,
+        "cases": 702,
+        "failures": 0,
+        "outputs": {
+          "degree": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 126320
+          },
+          "elen": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 126320
+          },
+          "head": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 126320
+          },
+          "info": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 28080
+          },
+          "iw": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 7102128
+          },
+          "last": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 126320
+          },
+          "len": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 126320
+          },
+          "next": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 126320
+          },
+          "nv": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 126320
+          },
+          "pe": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 126320
+          },
+          "w": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 126320
+          }
+        },
+        "rejected_patterns": 0
+      },
+      "amd_l_aat": {
+        "builds": 2,
+        "cases": 736,
+        "failures": 0,
+        "outputs": {
+          "info": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 29440
+          },
+          "len": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 126320
+          },
+          "nzaat": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 1472
+          },
+          "tp": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 126320
+          }
+        },
+        "rejected_patterns": 0
+      },
+      "amd_l_defaults": {
+        "builds": 2,
+        "cases": 742,
+        "failures": 0,
+        "outputs": {
+          "control": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 7420
+          }
+        },
+        "rejected_patterns": 0
+      },
+      "amd_l_order": {
+        "builds": 2,
+        "cases": 736,
+        "failures": 0,
+        "outputs": {
+          "info": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 29440
+          },
+          "p": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 126320
+          },
+          "status": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 1472
+          }
+        },
+        "rejected_patterns": 6
+      },
+      "amd_l_post_tree": {
+        "builds": 2,
+        "cases": 742,
+        "failures": 0,
+        "outputs": {
+          "child": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 126336
+          },
+          "k": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 1484
+          },
+          "order": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 126336
+          },
+          "stack": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 126336
+          }
+        },
+        "rejected_patterns": 0
+      },
+      "amd_l_postorder": {
+        "builds": 2,
+        "cases": 742,
+        "failures": 0,
+        "outputs": {
+          "child": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 126336
+          },
+          "order": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 126336
+          },
+          "sibling": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 126336
+          },
+          "stack": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 126336
+          }
+        },
+        "rejected_patterns": 0
+      },
+      "amd_l_preprocess": {
+        "builds": 2,
+        "cases": 736,
+        "failures": 0,
+        "outputs": {
+          "flag": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 126320
+          },
+          "ri": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 4948076
+          },
+          "rp": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 127792
+          },
+          "w": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 126320
+          }
+        },
+        "rejected_patterns": 0
+      },
+      "amd_l_valid": {
+        "builds": 2,
+        "cases": 742,
+        "failures": 0,
+        "outputs": {
+          "result": {
+            "failures": 0,
+            "max_absolute_error": 0,
+            "max_relative_error": 0,
+            "max_ulp": 0,
+            "values": 1484
+          }
+        },
+        "rejected_patterns": 0
+      }
+    },
+    "rule": "Every integer and non-NaN bit is exact. NaNs compare as a class. Six invalid patterns return typed errors before ordering."
+  },
+  "inputs_sha256": {
+    "MANIFEST.sha256": "d1b3d63b1897bf3adfc188532432c280958d845b487b59875942d6253c068dcd",
+    "trace.json": "44e624276efc732778a5fa900e83d845ff772f21cb72cdb09635d8b5d704084a",
+    "../tolerances.json:amd": "1c1300210ebccdb419438866ca0a31a50df6d77e3fad62c5f9a961f6b6e979fb"
+  }
+}

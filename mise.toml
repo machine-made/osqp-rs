@@ -1,0 +1,9 @@
+# SPDX-License-Identifier: Apache-2.0
+# `mise run check` runs every gate that needs no C build. The commands are in scripts/check.sh.
+[tasks.check]
+description = "Format, lints, tests, dependency audit, documentation and source rules"
+run = "bash scripts/check.sh rust"
+
+[tasks.semver]
+description = "Public API against a base revision, before a release"
+run = "bash scripts/check.sh semver ${BASE_REV:-main}"

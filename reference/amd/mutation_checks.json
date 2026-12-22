@@ -1,0 +1,44 @@
+{
+  "rule": "Temporary one-bit source edits; each focused parity test must fail before its edit is removed.",
+  "experiments": [
+    {
+      "routine": "amd_l2",
+      "edit": "Flip bit zero of the upper-bound degree after its minimum update.",
+      "test": "amd_l2",
+      "exit_code": 101,
+      "passed": 0,
+      "failed": 1,
+      "case": "corpus__equality__adaptive_off.txt",
+      "output": "two.degree[1]",
+      "actual": 3,
+      "expected": 2,
+      "restored": true
+    },
+    {
+      "routine": "amd_l_postorder",
+      "edit": "Flip bit zero of the front size before the largest-child comparison.",
+      "test": "amd_l_postorder",
+      "exit_code": 101,
+      "passed": 0,
+      "failed": 1,
+      "case": "corpus__equality__check_25.txt",
+      "output": "postorder.order[3]",
+      "actual": 2,
+      "expected": 10,
+      "restored": true
+    },
+    {
+      "routine": "amd_l_aat",
+      "edit": "Flip bit zero of Len[j] after counting an upper entry.",
+      "test": "amd_l_aat",
+      "exit_code": 101,
+      "passed": 0,
+      "failed": 1,
+      "case": "corpus__analytic_lower.txt",
+      "output": "aat.info[5]",
+      "actual_bits": "3ff0000000000000",
+      "expected_bits": "4000000000000000",
+      "restored": true
+    }
+  ]
+}

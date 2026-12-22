@@ -1,0 +1,27 @@
+2 1
+0x1.0000000000000p+0 0x1.0000000000000p+0
+0 1
+3 1
+0 1 3
+0 0 1
+0x1.1ff204103dabap+1 -0x1.fc65afeda72aep-9 0x1.536bf720651ffp+2
+0 1 1
+0
+-0x1.964b9aa507e00p-6
+0x1.0000000000000p+0
+5
+solve
+4
+0x1.56e1fc2f8f359p-997 0x1.56e1fc2f8f359p-997 0x1.56e1fc2f8f359p-997
+update_matrices
+all
+none
+0x1.41bc639d5ea8ep+2 -0x1.95570aefc5d1fp-8 0x1.d1125ea68b7d0p+1
+update_matrices
+none
+all
+0x1.33ee5cfd8bdfcp-3
+warm_start
+0x1.47f2397518008p-3 0x1.17044ffa85180p-6
+update_settings
+0x1.0c6f7a0b5ed8dp-20 0x1.0000000000000p+0

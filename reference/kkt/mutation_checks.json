@@ -1,0 +1,8 @@
+{
+  "rule": "Each temporary defect flips only the low value bit. All defects were restored before final gates.",
+  "experiments": [
+    {"routine": "form_KKT", "test": "form_kkt", "defect": "Flip bit zero after the upper diagonal shift", "exit_code": 100, "failed": 1, "actual_bits": "4008000000000001", "expected_bits": "4008000000000000"},
+    {"routine": "csc_symperm", "test": "csc_symperm", "defect": "Flip bit zero during the raw value copy", "exit_code": 100, "failed": 1, "actual_bits": "4000000000000001", "expected_bits": "4000000000000000"},
+    {"routine": "update_KKT_A", "test": "update_kkt_a", "defect": "Flip bit zero during the mapped A value assignment", "exit_code": 100, "failed": 1, "actual_bits": "6974e718d7d7625b", "expected_bits": "6974e718d7d7625a"}
+  ]
+}

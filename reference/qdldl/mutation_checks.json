@@ -1,0 +1,38 @@
+{
+  "rule": "Temporary source edits; focused tests must fail before each edit is removed.",
+  "experiments": [
+    {
+      "routine": "factor",
+      "edit": "Flip bit zero of Lx[tmp] after its reciprocal pivot product.",
+      "test": "factor_parity",
+      "exit_code": 101,
+      "passed": 0,
+      "failed": 1,
+      "actual_bits": "3ff0000000000001",
+      "expected_bits": "3ff0000000000000",
+      "restored": true
+    },
+    {
+      "routine": "etree",
+      "edit": "Flip bit zero of the first nonempty count output.",
+      "test": "etree_parity",
+      "exit_code": 101,
+      "passed": 0,
+      "failed": 1,
+      "actual_counts": [0, 0],
+      "expected_counts": [1, 0],
+      "restored": true
+    },
+    {
+      "routine": "solve",
+      "edit": "Flip bit zero of the first solution output.",
+      "test": "solve_parity",
+      "exit_code": 101,
+      "passed": 0,
+      "failed": 1,
+      "actual_bits_decimal": "13831053046788247597",
+      "expected_bits_decimal": "13831053046788247596",
+      "restored": true
+    }
+  ]
+}

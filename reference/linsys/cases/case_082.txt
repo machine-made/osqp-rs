@@ -1,0 +1,23 @@
+2 0
+0x1.0000000000000p+0 0x1.0000000000000p+0
+0 0
+2 0
+0 1 2
+0 1
+0x1.2aaa364d6bca4p+2 0x1.ca7fee3cb3598p+0
+0 0 0
+5
+solve
+5
+0x1.56e1fc2f8f359p-997 0x1.56e1fc2f8f359p-997
+update_matrices
+all
+none
+0x1.869285157309fp+2 0x1.817e232a7a440p+1
+update_matrices
+none
+none
+warm_start
+-0x1.bbb34a8412e1ep-1 -0x1.723c55f2496e4p-2
+update_settings
+0x1.0c6f7a0b5ed8dp-20 0x1.0000000000000p+0

@@ -1,0 +1,250 @@
+{
+  "routines": [
+    {
+      "c_function": "csc_is_eq",
+      "rust_name": "csc_is_eq",
+      "rust_file": "src/csc_utils.rs",
+      "c_file": "vendor/osqp/algebra/_common/csc_utils.c",
+      "first_corpus_calls": 0
+    },
+    {
+      "c_function": "csc_cumsum",
+      "rust_name": "csc_cumsum",
+      "rust_file": "src/csc_utils.rs",
+      "c_file": "vendor/osqp/algebra/_common/csc_utils.c",
+      "first_corpus_calls": 398
+    },
+    {
+      "c_function": "csc_submatrix_byrows",
+      "rust_name": "csc_submatrix_byrows",
+      "rust_file": "src/csc_utils.rs",
+      "c_file": "vendor/osqp/algebra/_common/csc_utils.c",
+      "first_corpus_calls": 26
+    },
+    {
+      "c_function": "csc_extract_diag",
+      "rust_name": "csc_extract_diag",
+      "rust_file": "src/csc_utils.rs",
+      "c_file": "vendor/osqp/algebra/_common/csc_utils.c",
+      "first_corpus_calls": 0
+    },
+    {
+      "c_function": "csc_pinv",
+      "rust_name": "csc_pinv",
+      "rust_file": "src/csc_utils.rs",
+      "c_file": "vendor/osqp/algebra/_common/csc_utils.c",
+      "first_corpus_calls": 398
+    },
+    {
+      "c_function": "csc_symperm",
+      "rust_name": "csc_symperm",
+      "rust_file": "src/csc_utils.rs",
+      "c_file": "vendor/osqp/algebra/_common/csc_utils.c",
+      "first_corpus_calls": 398
+    },
+    {
+      "c_function": "csc_copy",
+      "rust_name": "csc_copy",
+      "rust_file": "src/csc_utils.rs",
+      "c_file": "vendor/osqp/algebra/_common/csc_utils.c",
+      "first_corpus_calls": 752
+    },
+    {
+      "c_function": "csc_to_dns",
+      "rust_name": "csc_to_dns",
+      "rust_file": "src/csc_utils.rs",
+      "c_file": "vendor/osqp/algebra/_common/csc_utils.c",
+      "first_corpus_calls": 0
+    },
+    {
+      "c_function": "csc_done",
+      "rust_name": "csc_done",
+      "rust_file": "src/csc_utils.rs",
+      "c_file": "vendor/osqp/algebra/_common/csc_utils.c",
+      "first_corpus_calls": 398
+    },
+    {
+      "c_function": "form_KKT",
+      "rust_name": "form_kkt",
+      "rust_file": "src/kkt.rs",
+      "c_file": "vendor/osqp/algebra/_common/kkt.c",
+      "first_corpus_calls": 398
+    },
+    {
+      "c_function": "update_KKT_P",
+      "rust_name": "update_kkt_p",
+      "rust_file": "src/kkt.rs",
+      "c_file": "vendor/osqp/algebra/_common/kkt.c",
+      "first_corpus_calls": 13
+    },
+    {
+      "c_function": "update_KKT_A",
+      "rust_name": "update_kkt_a",
+      "rust_file": "src/kkt.rs",
+      "c_file": "vendor/osqp/algebra/_common/kkt.c",
+      "first_corpus_calls": 13
+    },
+    {
+      "c_function": "update_KKT_param2",
+      "rust_name": "update_kkt_param2",
+      "rust_file": "src/kkt.rs",
+      "c_file": "vendor/osqp/algebra/_common/kkt.c",
+      "first_corpus_calls": 62
+    }
+  ],
+  "static_helpers": [
+    {
+      "c_function": "float_vec_set_scalar",
+      "c_file": "vendor/osqp/algebra/_common/csc_utils.c",
+      "first_corpus_calls": 0,
+      "tested_through": "csc_extract_diag"
+    },
+    {
+      "c_function": "int_vec_set_scalar",
+      "c_file": "vendor/osqp/algebra/_common/csc_utils.c",
+      "first_corpus_calls": 4,
+      "tested_through": "csc_copy, csc_submatrix_byrows, csc_symperm"
+    },
+    {
+      "c_function": "prea_int_vec_copy",
+      "c_file": "vendor/osqp/algebra/_common/csc_utils.c",
+      "first_corpus_calls": 1504,
+      "tested_through": "csc_copy, csc_submatrix_byrows, csc_symperm"
+    },
+    {
+      "c_function": "prea_vec_copy",
+      "c_file": "vendor/osqp/algebra/_common/csc_utils.c",
+      "first_corpus_calls": 752,
+      "tested_through": "csc_copy, csc_submatrix_byrows, csc_symperm"
+    },
+    {
+      "c_function": "_count_diagonal_entries",
+      "c_file": "vendor/osqp/algebra/_common/kkt.c",
+      "first_corpus_calls": 398,
+      "tested_through": "form_KKT"
+    },
+    {
+      "c_function": "_kkt_assemble_csc",
+      "c_file": "vendor/osqp/algebra/_common/kkt.c",
+      "first_corpus_calls": 398,
+      "tested_through": "form_KKT"
+    },
+    {
+      "c_function": "_kkt_backshift_colptrs",
+      "c_file": "vendor/osqp/algebra/_common/kkt.c",
+      "first_corpus_calls": 398,
+      "tested_through": "form_KKT"
+    },
+    {
+      "c_function": "_kkt_colcount_block",
+      "c_file": "vendor/osqp/algebra/_common/kkt.c",
+      "first_corpus_calls": 796,
+      "tested_through": "form_KKT"
+    },
+    {
+      "c_function": "_kkt_colcount_diag",
+      "c_file": "vendor/osqp/algebra/_common/kkt.c",
+      "first_corpus_calls": 398,
+      "tested_through": "form_KKT"
+    },
+    {
+      "c_function": "_kkt_colcount_missing_diag",
+      "c_file": "vendor/osqp/algebra/_common/kkt.c",
+      "first_corpus_calls": 398,
+      "tested_through": "form_KKT"
+    },
+    {
+      "c_function": "_kkt_colcount_to_colptr",
+      "c_file": "vendor/osqp/algebra/_common/kkt.c",
+      "first_corpus_calls": 398,
+      "tested_through": "form_KKT"
+    },
+    {
+      "c_function": "_kkt_fill_block",
+      "c_file": "vendor/osqp/algebra/_common/kkt.c",
+      "first_corpus_calls": 796,
+      "tested_through": "form_KKT"
+    },
+    {
+      "c_function": "_kkt_fill_diag_zeros",
+      "c_file": "vendor/osqp/algebra/_common/kkt.c",
+      "first_corpus_calls": 398,
+      "tested_through": "form_KKT"
+    },
+    {
+      "c_function": "_kkt_fill_missing_diag_zeros",
+      "c_file": "vendor/osqp/algebra/_common/kkt.c",
+      "first_corpus_calls": 398,
+      "tested_through": "form_KKT"
+    },
+    {
+      "c_function": "_kkt_shifts_param1",
+      "c_file": "vendor/osqp/algebra/_common/kkt.c",
+      "first_corpus_calls": 398,
+      "tested_through": "form_KKT"
+    },
+    {
+      "c_function": "_kkt_shifts_param2",
+      "c_file": "vendor/osqp/algebra/_common/kkt.c",
+      "first_corpus_calls": 398,
+      "tested_through": "form_KKT"
+    }
+  ],
+  "out_of_scope": [
+    {
+      "c_function": "csc_calloc",
+      "c_file": "vendor/osqp/algebra/_common/csc_utils.c",
+      "first_corpus_calls": 398,
+      "reason": "C allocation and free have no numerical Rust counterpart."
+    },
+    {
+      "c_function": "csc_malloc",
+      "c_file": "vendor/osqp/algebra/_common/csc_utils.c",
+      "first_corpus_calls": 5120,
+      "reason": "C allocation and free have no numerical Rust counterpart."
+    },
+    {
+      "c_function": "csc_spalloc",
+      "c_file": "vendor/osqp/algebra/_common/csc_utils.c",
+      "first_corpus_calls": 1574,
+      "reason": "C allocation and free have no numerical Rust counterpart."
+    },
+    {
+      "c_function": "csc_spfree",
+      "c_file": "vendor/osqp/algebra/_common/csc_utils.c",
+      "first_corpus_calls": 1574,
+      "reason": "C allocation and free have no numerical Rust counterpart."
+    },
+    {
+      "c_function": "triplet_to_csc",
+      "c_file": "vendor/osqp/algebra/_common/csc_utils.c",
+      "first_corpus_calls": 0,
+      "reason": "The frozen builtin CSC build does not reach this path."
+    },
+    {
+      "c_function": "triplet_to_csr",
+      "c_file": "vendor/osqp/algebra/_common/csc_utils.c",
+      "first_corpus_calls": 0,
+      "reason": "The frozen builtin CSC build does not reach this path."
+    },
+    {
+      "c_function": "triu_to_csc",
+      "c_file": "vendor/osqp/algebra/_common/csc_utils.c",
+      "first_corpus_calls": 0,
+      "reason": "The frozen builtin CSC build does not reach this path."
+    },
+    {
+      "c_function": "vstack",
+      "c_file": "vendor/osqp/algebra/_common/csc_utils.c",
+      "first_corpus_calls": 0,
+      "reason": "The frozen builtin CSC build does not reach this path."
+    },
+    {
+      "c_function": "_kkt_assemble_csr",
+      "c_file": "vendor/osqp/algebra/_common/kkt.c",
+      "first_corpus_calls": 0,
+      "reason": "The frozen builtin CSC build does not reach this path."
+    }
+  ],
+  "note": "The card also requests equality, diagonal extraction, and dense conversion, which the first corpus did not call."
+}

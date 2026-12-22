@@ -1,0 +1,909 @@
+{
+  "flags": "-O0 -ffp-contract=off --coverage",
+  "files": {
+    "vendor/osqp/algebra/_common/lin_sys/qdldl/qdldl_interface.c": {
+      "sha256": "419cbf3f84e1d5ae3d2d23df2d2c5800d0e6575d3663fa3ba3cc00a9cd1a11aa",
+      "lines": 378,
+      "lines_reached": 175,
+      "branches": 188,
+      "branches_reached": 78,
+      "functions": [
+        {
+          "function": "update_settings_linsys_solver_qdldl",
+          "calls": 485
+        },
+        {
+          "function": "warm_start_linsys_solver_qdldl",
+          "calls": 1074
+        },
+        {
+          "function": "free_linsys_solver_qdldl",
+          "calls": 884
+        },
+        {
+          "function": "LDL_factor",
+          "calls": 884
+        },
+        {
+          "function": "permute_KKT",
+          "calls": 884
+        },
+        {
+          "function": "init_linsys_solver_qdldl",
+          "calls": 884
+        },
+        {
+          "function": "name_qdldl",
+          "calls": 0
+        },
+        {
+          "function": "LDLSolve",
+          "calls": 23997
+        },
+        {
+          "function": "solve_linsys_qdldl",
+          "calls": 23997
+        },
+        {
+          "function": "update_linsys_solver_matrices_qdldl",
+          "calls": 254
+        },
+        {
+          "function": "update_linsys_solver_rho_vec_qdldl",
+          "calls": 207
+        },
+        {
+          "function": "_colcount_diag",
+          "calls": 0
+        },
+        {
+          "function": "_colcount_block",
+          "calls": 0
+        },
+        {
+          "function": "_colcount_to_colptr",
+          "calls": 0
+        },
+        {
+          "function": "_fill_block",
+          "calls": 0
+        },
+        {
+          "function": "_fill_diag_values",
+          "calls": 0
+        },
+        {
+          "function": "_backshift_colptrs",
+          "calls": 0
+        },
+        {
+          "function": "_adj_perturb",
+          "calls": 0
+        },
+        {
+          "function": "_adj_assemble_csc",
+          "calls": 0
+        },
+        {
+          "function": "adjoint_derivative_qdldl",
+          "calls": 0
+        }
+      ],
+      "unreached_lines": [
+        {
+          "line": 106,
+          "reason": "form_KKT writes an upper matrix. A negative count does not occur."
+        },
+        {
+          "line": 163,
+          "reason": "AMD returns an error only for an invalid pattern."
+        },
+        {
+          "line": 164,
+          "reason": "AMD returns an error only for an invalid pattern."
+        },
+        {
+          "line": 358,
+          "reason": "KKT is null only when allocation fails. The driver does not force it."
+        },
+        {
+          "line": 359,
+          "reason": "KKT is null only when allocation fails. The driver does not force it."
+        },
+        {
+          "line": 360,
+          "reason": "KKT is null only when allocation fails. The driver does not force it."
+        },
+        {
+          "line": 386,
+          "reason": "The solver name is never called. Rust keeps no name string."
+        },
+        {
+          "line": 389,
+          "reason": "The solver name is never called. Rust keeps no name string."
+        },
+        {
+          "line": 536,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 541,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 542,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 544,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 547,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 554,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 555,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 556,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 557,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 562,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 563,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 566,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 568,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 571,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 573,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 574,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 575,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 576,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 578,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 582,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 590,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 591,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 592,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 593,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 594,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 597,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 598,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 601,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 602,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 603,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 604,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 607,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 609,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 618,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 619,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 620,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 621,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 622,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 623,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 624,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 626,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 628,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 629,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 631,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 633,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 636,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 637,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 639,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 640,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 642,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 646,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 647,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 648,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 649,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 651,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 652,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 653,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 655,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 657,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 664,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 665,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 666,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 670,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 672,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 673,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 674,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 675,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 676,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 677,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 678,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 679,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 682,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 684,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 685,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 686,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 687,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 688,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 689,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 690,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 691,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 693,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 695,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 697,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 707,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 709,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 710,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 711,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 714,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 715,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 716,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 718,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 719,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 720,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 721,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 722,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 723,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 724,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 725,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 727,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 728,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 729,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 731,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 733,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 735,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 736,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 737,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 740,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 745,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 749,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 751,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 752,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 754,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 755,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 756,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 759,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 760,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 763,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 764,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 768,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 769,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 770,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 773,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 774,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 776,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 777,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 778,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 783,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 787,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 788,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 789,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 793,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 794,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 795,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 796,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 799,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 800,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 801,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 802,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 803,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 806,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 808,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 809,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 811,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 812,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 813,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 816,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 818,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 819,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 821,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 822,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 823,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 827,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 828,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 829,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 831,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 832,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 834,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 835,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 836,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 840,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 841,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 842,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 843,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 845,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 846,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 847,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 849,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 854,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 857,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 858,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 859,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 861,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 862,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 863,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 865,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 866,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 867,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 869,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 870,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 872,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 873,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 875,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 876,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 877,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 878,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 879,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 880,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 881,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 882,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 883,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 884,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 886,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 887,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 888,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        },
+        {
+          "line": 890,
+          "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+        }
+      ]
+    }
+  },
+  "unexplained": 0
+}

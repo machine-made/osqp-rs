@@ -1,0 +1,1485 @@
+{
+  "flags": "-O0 -ffp-contract=off --coverage",
+  "files": {
+    "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/amd_order.c": {
+      "sha256": "c8e733de701400d4afbf610cc17247fa3144249c4a0d7511d05c4333c5380918",
+      "lines": 85,
+      "lines_reached": 67,
+      "branches": 70,
+      "branches_reached": 38,
+      "functions": [
+        {
+          "function": "amd_l_order",
+          "calls": 742
+        }
+      ],
+      "unreached_lines": [
+        {
+          "line": 78,
+          "reason": "The n or nz size_t byte overflow guard needs counts beyond the allocated case storage. Rust checks this bound without allocating."
+        },
+        {
+          "line": 79,
+          "reason": "The n or nz size_t byte overflow guard needs counts beyond the allocated case storage. Rust checks this bound without allocating."
+        },
+        {
+          "line": 99,
+          "reason": "Only failure of the Len or Pinv allocation enters this cleanup path."
+        },
+        {
+          "line": 100,
+          "reason": "Only failure of the Len or Pinv allocation enters this cleanup path."
+        },
+        {
+          "line": 101,
+          "reason": "Only failure of the Len or Pinv allocation enters this cleanup path."
+        },
+        {
+          "line": 102,
+          "reason": "Only failure of the Len or Pinv allocation enters this cleanup path."
+        },
+        {
+          "line": 116,
+          "reason": "Only failure of the Rp or Ri allocation enters this cleanup path."
+        },
+        {
+          "line": 117,
+          "reason": "Only failure of the Rp or Ri allocation enters this cleanup path."
+        },
+        {
+          "line": 118,
+          "reason": "Only failure of the Rp or Ri allocation enters this cleanup path."
+        },
+        {
+          "line": 119,
+          "reason": "Only failure of the Rp or Ri allocation enters this cleanup path."
+        },
+        {
+          "line": 120,
+          "reason": "Only failure of the Rp or Ri allocation enters this cleanup path."
+        },
+        {
+          "line": 121,
+          "reason": "Only failure of the Rp or Ri allocation enters this cleanup path."
+        },
+        {
+          "line": 169,
+          "reason": "The S cleanup path needs allocation failure or a size overflow beyond this corpus storage. Rust checks the size bounds without allocating."
+        },
+        {
+          "line": 170,
+          "reason": "The S cleanup path needs allocation failure or a size overflow beyond this corpus storage. Rust checks the size bounds without allocating."
+        },
+        {
+          "line": 171,
+          "reason": "The S cleanup path needs allocation failure or a size overflow beyond this corpus storage. Rust checks the size bounds without allocating."
+        },
+        {
+          "line": 172,
+          "reason": "The S cleanup path needs allocation failure or a size overflow beyond this corpus storage. Rust checks the size bounds without allocating."
+        },
+        {
+          "line": 173,
+          "reason": "The S cleanup path needs allocation failure or a size overflow beyond this corpus storage. Rust checks the size bounds without allocating."
+        },
+        {
+          "line": 174,
+          "reason": "The S cleanup path needs allocation failure or a size overflow beyond this corpus storage. Rust checks the size bounds without allocating."
+        }
+      ],
+      "branch_counts": [
+        {
+          "line": 41,
+          "counts": [
+            742,
+            0
+          ]
+        },
+        {
+          "line": 43,
+          "counts": [
+            14840,
+            742
+          ]
+        },
+        {
+          "line": 52,
+          "counts": [
+            742,
+            0,
+            742,
+            0,
+            742,
+            0,
+            1,
+            741
+          ]
+        },
+        {
+          "line": 54,
+          "counts": [
+            1,
+            0
+          ]
+        },
+        {
+          "line": 58,
+          "counts": [
+            34,
+            707
+          ]
+        },
+        {
+          "line": 64,
+          "counts": [
+            707,
+            0
+          ]
+        },
+        {
+          "line": 68,
+          "counts": [
+            1,
+            706
+          ]
+        },
+        {
+          "line": 70,
+          "counts": [
+            1,
+            0
+          ]
+        },
+        {
+          "line": 75,
+          "counts": [
+            706,
+            0
+          ]
+        },
+        {
+          "line": 76,
+          "counts": [
+            0,
+            706
+          ]
+        },
+        {
+          "line": 78,
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "line": 85,
+          "counts": [
+            4,
+            702
+          ]
+        },
+        {
+          "line": 87,
+          "counts": [
+            4,
+            0
+          ]
+        },
+        {
+          "line": 96,
+          "counts": [
+            702,
+            0,
+            0,
+            702
+          ]
+        },
+        {
+          "line": 101,
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "line": 105,
+          "counts": [
+            16,
+            686
+          ]
+        },
+        {
+          "line": 112,
+          "counts": [
+            16,
+            0
+          ]
+        },
+        {
+          "line": 113,
+          "counts": [
+            16,
+            0,
+            0,
+            16
+          ]
+        },
+        {
+          "line": 120,
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "line": 153,
+          "counts": [
+            5616,
+            0,
+            4914,
+            702
+          ]
+        },
+        {
+          "line": 159,
+          "counts": [
+            702,
+            0,
+            702,
+            0
+          ]
+        },
+        {
+          "line": 160,
+          "counts": [
+            702,
+            0,
+            702,
+            0
+          ]
+        },
+        {
+          "line": 161,
+          "counts": [
+            702,
+            0
+          ]
+        },
+        {
+          "line": 166,
+          "counts": [
+            0,
+            702
+          ]
+        },
+        {
+          "line": 173,
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "line": 176,
+          "counts": [
+            702,
+            0
+          ]
+        },
+        {
+          "line": 197,
+          "counts": [
+            702,
+            0
+          ]
+        }
+      ]
+    },
+    "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/amd_1.c": {
+      "sha256": "246798ba429d0b5474cf98e7104e1d77b4cf671d55c5e09255b1c30b04b39dcc",
+      "lines": 50,
+      "lines_reached": 50,
+      "branches": 20,
+      "branches_reached": 20,
+      "functions": [
+        {
+          "function": "amd_l1",
+          "calls": 1404
+        }
+      ],
+      "unreached_lines": [],
+      "branch_counts": [
+        {
+          "line": 69,
+          "counts": [
+            126320,
+            1404
+          ]
+        },
+        {
+          "line": 86,
+          "counts": [
+            126320,
+            1404
+          ]
+        },
+        {
+          "line": 93,
+          "counts": [
+            3007750,
+            13680
+          ]
+        },
+        {
+          "line": 98,
+          "counts": [
+            2895110,
+            112640
+          ]
+        },
+        {
+          "line": 107,
+          "counts": [
+            80980,
+            31660
+          ]
+        },
+        {
+          "line": 122,
+          "counts": [
+            1954502,
+            940748
+          ]
+        },
+        {
+          "line": 126,
+          "counts": [
+            140,
+            1954362
+          ]
+        },
+        {
+          "line": 135,
+          "counts": [
+            1954354,
+            8
+          ]
+        },
+        {
+          "line": 153,
+          "counts": [
+            126320,
+            1404
+          ]
+        },
+        {
+          "line": 155,
+          "counts": [
+            11572,
+            126320
+          ]
+        }
+      ]
+    },
+    "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/amd_2.c": {
+      "sha256": "1ddcbf2540171b669caf8af08b51ab0675f67db4844e654d906da2e7ee78cb65",
+      "lines": 351,
+      "lines_reached": 351,
+      "branches": 184,
+      "branches_reached": 179,
+      "functions": [
+        {
+          "function": "clear_flag",
+          "calls": 211590
+        },
+        {
+          "function": "amd_l2",
+          "calls": 2106
+        }
+      ],
+      "unreached_lines": [],
+      "branch_counts": [
+        {
+          "line": 25,
+          "counts": [
+            209484,
+            2106,
+            0,
+            209484
+          ]
+        },
+        {
+          "line": 27,
+          "counts": [
+            189480,
+            2106
+          ]
+        },
+        {
+          "line": 29,
+          "counts": [
+            189480,
+            0
+          ]
+        },
+        {
+          "line": 585,
+          "counts": [
+            462,
+            1644
+          ]
+        },
+        {
+          "line": 596,
+          "counts": [
+            3,
+            2103
+          ]
+        },
+        {
+          "line": 610,
+          "counts": [
+            189480,
+            2106
+          ]
+        },
+        {
+          "line": 640,
+          "counts": [
+            189480,
+            2106
+          ]
+        },
+        {
+          "line": 644,
+          "counts": [
+            25404,
+            164076
+          ]
+        },
+        {
+          "line": 660,
+          "counts": [
+            12924,
+            151152
+          ]
+        },
+        {
+          "line": 687,
+          "counts": [
+            142368,
+            8784
+          ]
+        },
+        {
+          "line": 698,
+          "counts": [
+            104742,
+            2106
+          ]
+        },
+        {
+          "line": 719,
+          "counts": [
+            140577,
+            0
+          ]
+        },
+        {
+          "line": 722,
+          "counts": [
+            104742,
+            35835
+          ]
+        },
+        {
+          "line": 734,
+          "counts": [
+            95736,
+            9006
+          ]
+        },
+        {
+          "line": 764,
+          "counts": [
+            64527,
+            40215
+          ]
+        },
+        {
+          "line": 774,
+          "counts": [
+            452625,
+            64527
+          ]
+        },
+        {
+          "line": 779,
+          "counts": [
+            353811,
+            98814
+          ]
+        },
+        {
+          "line": 800,
+          "counts": [
+            271701,
+            82110
+          ]
+        },
+        {
+          "line": 801,
+          "counts": [
+            264464,
+            89347
+          ]
+        },
+        {
+          "line": 825,
+          "counts": [
+            99951,
+            40215
+          ]
+        },
+        {
+          "line": 828,
+          "counts": [
+            40215,
+            59736
+          ]
+        },
+        {
+          "line": 855,
+          "counts": [
+            1070238,
+            99951
+          ]
+        },
+        {
+          "line": 863,
+          "counts": [
+            803379,
+            266859
+          ]
+        },
+        {
+          "line": 870,
+          "counts": [
+            207,
+            803172
+          ]
+        },
+        {
+          "line": 883,
+          "counts": [
+            6,
+            201
+          ]
+        },
+        {
+          "line": 887,
+          "counts": [
+            12,
+            195
+          ]
+        },
+        {
+          "line": 893,
+          "counts": [
+            90720,
+            207
+          ]
+        },
+        {
+          "line": 896,
+          "counts": [
+            53307,
+            37413
+          ]
+        },
+        {
+          "line": 909,
+          "counts": [
+            1017312,
+            207
+          ]
+        },
+        {
+          "line": 913,
+          "counts": [
+            964005,
+            53307
+          ]
+        },
+        {
+          "line": 920,
+          "counts": [
+            676518,
+            53307
+          ]
+        },
+        {
+          "line": 929,
+          "counts": [
+            8067,
+            207
+          ]
+        },
+        {
+          "line": 959,
+          "counts": [
+            427551,
+            375828
+          ]
+        },
+        {
+          "line": 960,
+          "counts": [
+            604803,
+            198576
+          ]
+        },
+        {
+          "line": 973,
+          "counts": [
+            59736,
+            40215
+          ]
+        },
+        {
+          "line": 1034,
+          "counts": [
+            1157190,
+            104742
+          ]
+        },
+        {
+          "line": 1040,
+          "counts": [
+            1070565,
+            86625
+          ]
+        },
+        {
+          "line": 1046,
+          "counts": [
+            8531640,
+            1070565
+          ]
+        },
+        {
+          "line": 1052,
+          "counts": [
+            6244947,
+            2286693
+          ]
+        },
+        {
+          "line": 1058,
+          "counts": [
+            1448304,
+            838389
+          ]
+        },
+        {
+          "line": 1083,
+          "counts": [
+            1157190,
+            104742
+          ]
+        },
+        {
+          "line": 1100,
+          "counts": [
+            652917,
+            504273
+          ]
+        },
+        {
+          "line": 1102,
+          "counts": [
+            5311071,
+            652917
+          ]
+        },
+        {
+          "line": 1107,
+          "counts": [
+            4776711,
+            534360
+          ]
+        },
+        {
+          "line": 1112,
+          "counts": [
+            4756374,
+            20337
+          ]
+        },
+        {
+          "line": 1133,
+          "counts": [
+            3220569,
+            504273
+          ]
+        },
+        {
+          "line": 1138,
+          "counts": [
+            2783187,
+            437382
+          ]
+        },
+        {
+          "line": 1163,
+          "counts": [
+            12837324,
+            1157190
+          ]
+        },
+        {
+          "line": 1168,
+          "counts": [
+            10770930,
+            2066394
+          ]
+        },
+        {
+          "line": 1188,
+          "counts": [
+            121806,
+            1035384,
+            25506,
+            96300
+          ]
+        },
+        {
+          "line": 1263,
+          "counts": [
+            1006401,
+            125283
+          ]
+        },
+        {
+          "line": 1303,
+          "counts": [
+            1157190,
+            104742
+          ]
+        },
+        {
+          "line": 1308,
+          "counts": [
+            1123461,
+            33729
+          ]
+        },
+        {
+          "line": 1324,
+          "counts": [
+            88335,
+            1035126
+          ]
+        },
+        {
+          "line": 1329,
+          "counts": [
+            909939,
+            125187
+          ]
+        },
+        {
+          "line": 1350,
+          "counts": [
+            1110780,
+            107433,
+            94752,
+            1016028
+          ]
+        },
+        {
+          "line": 1364,
+          "counts": [
+            1190973,
+            94752
+          ]
+        },
+        {
+          "line": 1378,
+          "counts": [
+            113163,
+            94752
+          ]
+        },
+        {
+          "line": 1389,
+          "counts": [
+            32742,
+            80421,
+            28203,
+            4539
+          ]
+        },
+        {
+          "line": 1391,
+          "counts": [
+            89172,
+            92259,
+            68268,
+            20904
+          ]
+        },
+        {
+          "line": 1394,
+          "counts": [
+            7299,
+            60969
+          ]
+        },
+        {
+          "line": 1396,
+          "counts": [
+            20904,
+            92259
+          ]
+        },
+        {
+          "line": 1446,
+          "counts": [
+            1157190,
+            104742
+          ]
+        },
+        {
+          "line": 1452,
+          "counts": [
+            1110780,
+            46410
+          ]
+        },
+        {
+          "line": 1472,
+          "counts": [
+            979560,
+            131220
+          ]
+        },
+        {
+          "line": 1502,
+          "counts": [
+            24669,
+            80073
+          ]
+        },
+        {
+          "line": 1509,
+          "counts": [
+            40215,
+            64527
+          ]
+        },
+        {
+          "line": 1523,
+          "counts": [
+            104742,
+            0
+          ]
+        },
+        {
+          "line": 1527,
+          "counts": [
+            3432,
+            101310
+          ]
+        },
+        {
+          "line": 1559,
+          "counts": [
+            2106,
+            0
+          ]
+        },
+        {
+          "line": 1564,
+          "counts": [
+            2079,
+            27
+          ]
+        },
+        {
+          "line": 1634,
+          "counts": [
+            189480,
+            2106
+          ]
+        },
+        {
+          "line": 1640,
+          "counts": [
+            189480,
+            2106
+          ]
+        },
+        {
+          "line": 1708,
+          "counts": [
+            189480,
+            2106
+          ]
+        },
+        {
+          "line": 1710,
+          "counts": [
+            59334,
+            130146
+          ]
+        },
+        {
+          "line": 1724,
+          "counts": [
+            12924,
+            46410
+          ]
+        },
+        {
+          "line": 1732,
+          "counts": [
+            16491,
+            46410
+          ]
+        },
+        {
+          "line": 1751,
+          "counts": [
+            62901,
+            46410
+          ]
+        },
+        {
+          "line": 1778,
+          "counts": [
+            189480,
+            2106
+          ]
+        },
+        {
+          "line": 1783,
+          "counts": [
+            189480,
+            2106
+          ]
+        },
+        {
+          "line": 1787,
+          "counts": [
+            130146,
+            59334
+          ]
+        },
+        {
+          "line": 1797,
+          "counts": [
+            131889,
+            363
+          ]
+        },
+        {
+          "line": 1800,
+          "counts": [
+            1743,
+            130146
+          ]
+        },
+        {
+          "line": 1808,
+          "counts": [
+            189480,
+            2106
+          ]
+        },
+        {
+          "line": 1810,
+          "counts": [
+            59334,
+            130146
+          ]
+        },
+        {
+          "line": 1814,
+          "counts": [
+            46410,
+            12924
+          ]
+        },
+        {
+          "line": 1835,
+          "counts": [
+            189480,
+            2106
+          ]
+        }
+      ]
+    },
+    "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/amd_aat.c": {
+      "sha256": "823b15833e913af293c0b059f7bf5174b387f77699253ce0a0ff92a281e4fb2c",
+      "lines": 57,
+      "lines_reached": 57,
+      "branches": 30,
+      "branches_reached": 28,
+      "functions": [
+        {
+          "function": "amd_l_aat",
+          "calls": 2140
+        }
+      ],
+      "unreached_lines": [],
+      "branch_counts": [
+        {
+          "line": 40,
+          "counts": [
+            2140,
+            0
+          ]
+        },
+        {
+          "line": 43,
+          "counts": [
+            42800,
+            2140
+          ]
+        },
+        {
+          "line": 50,
+          "counts": [
+            189480,
+            2140
+          ]
+        },
+        {
+          "line": 59,
+          "counts": [
+            189480,
+            2140
+          ]
+        },
+        {
+          "line": 66,
+          "counts": [
+            4511625,
+            20520
+          ]
+        },
+        {
+          "line": 70,
+          "counts": [
+            4342665,
+            168960
+          ]
+        },
+        {
+          "line": 79,
+          "counts": [
+            121470,
+            47490
+          ]
+        },
+        {
+          "line": 96,
+          "counts": [
+            2931753,
+            1411122
+          ]
+        },
+        {
+          "line": 99,
+          "counts": [
+            210,
+            2931543
+          ]
+        },
+        {
+          "line": 109,
+          "counts": [
+            2931531,
+            12
+          ]
+        },
+        {
+          "line": 129,
+          "counts": [
+            189480,
+            2140
+          ]
+        },
+        {
+          "line": 131,
+          "counts": [
+            17358,
+            189480
+          ]
+        },
+        {
+          "line": 153,
+          "counts": [
+            397,
+            1743
+          ]
+        },
+        {
+          "line": 163,
+          "counts": [
+            189480,
+            2140
+          ]
+        },
+        {
+          "line": 173,
+          "counts": [
+            2140,
+            0
+          ]
+        }
+      ]
+    },
+    "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/amd_postorder.c": {
+      "sha256": "49e2ec4776e8638a07c3504fcafac8b28cf4b6773d80ffe198f0976ce14e93d6",
+      "lines": 37,
+      "lines_reached": 37,
+      "branches": 30,
+      "branches_reached": 30,
+      "functions": [
+        {
+          "function": "amd_l_postorder",
+          "calls": 2848
+        }
+      ],
+      "unreached_lines": [],
+      "branch_counts": [
+        {
+          "line": 35,
+          "counts": [
+            252648,
+            2848
+          ]
+        },
+        {
+          "line": 45,
+          "counts": [
+            252648,
+            2848
+          ]
+        },
+        {
+          "line": 47,
+          "counts": [
+            193314,
+            59334
+          ]
+        },
+        {
+          "line": 51,
+          "counts": [
+            129880,
+            63434
+          ]
+        },
+        {
+          "line": 102,
+          "counts": [
+            252648,
+            2848
+          ]
+        },
+        {
+          "line": 104,
+          "counts": [
+            193314,
+            59334,
+            72328,
+            120986
+          ]
+        },
+        {
+          "line": 125,
+          "counts": [
+            129880,
+            72328
+          ]
+        },
+        {
+          "line": 129,
+          "counts": [
+            98795,
+            31085
+          ]
+        },
+        {
+          "line": 145,
+          "counts": [
+            16084,
+            56244
+          ]
+        },
+        {
+          "line": 149,
+          "counts": [
+            12559,
+            3525
+          ]
+        },
+        {
+          "line": 187,
+          "counts": [
+            252648,
+            2848
+          ]
+        },
+        {
+          "line": 194,
+          "counts": [
+            252648,
+            2848
+          ]
+        },
+        {
+          "line": 196,
+          "counts": [
+            76358,
+            176290,
+            63434,
+            12924
+          ]
+        }
+      ]
+    },
+    "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/amd_post_tree.c": {
+      "sha256": "f97d516d22e20ea6e81d3a1a4dfd04f8ad38a5e434657620a1b2ff89c34ebb87",
+      "lines": 15,
+      "lines_reached": 15,
+      "branches": 8,
+      "branches_reached": 8,
+      "functions": [
+        {
+          "function": "amd_l_post_tree",
+          "calls": 76795
+        }
+      ],
+      "unreached_lines": [],
+      "branch_counts": [
+        {
+          "line": 62,
+          "counts": [
+            356837,
+            76795
+          ]
+        },
+        {
+          "line": 70,
+          "counts": [
+            100355,
+            256482
+          ]
+        },
+        {
+          "line": 76,
+          "counts": [
+            179687,
+            100355
+          ]
+        },
+        {
+          "line": 84,
+          "counts": [
+            179687,
+            100355
+          ]
+        }
+      ]
+    },
+    "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/amd_valid.c": {
+      "sha256": "45bb926b9fbdffd3bf6712d48be030c3fad160d58cf15b25fc63f4b8806a739c",
+      "lines": 21,
+      "lines_reached": 21,
+      "branches": 24,
+      "branches_reached": 21,
+      "functions": [
+        {
+          "function": "amd_l_valid",
+          "calls": 1448
+        }
+      ],
+      "unreached_lines": [],
+      "branch_counts": [
+        {
+          "line": 49,
+          "counts": [
+            1447,
+            1,
+            1447,
+            0,
+            1447,
+            0,
+            0,
+            1447
+          ]
+        },
+        {
+          "line": 54,
+          "counts": [
+            1445,
+            2,
+            1,
+            1444
+          ]
+        },
+        {
+          "line": 60,
+          "counts": [
+            126328,
+            1438
+          ]
+        },
+        {
+          "line": 65,
+          "counts": [
+            2,
+            126326
+          ]
+        },
+        {
+          "line": 72,
+          "counts": [
+            4948084,
+            126322
+          ]
+        },
+        {
+          "line": 76,
+          "counts": [
+            4948082,
+            2,
+            2,
+            4948080
+          ]
+        },
+        {
+          "line": 82,
+          "counts": [
+            7890,
+            4940190
+          ]
+        }
+      ]
+    },
+    "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/amd_preprocess.c": {
+      "sha256": "e7022d7a1ff673e8d7e0c8325a916f1c8205653e9b1b8ecc79112c27bf44ff75",
+      "lines": 25,
+      "lines_reached": 25,
+      "branches": 18,
+      "branches_reached": 18,
+      "functions": [
+        {
+          "function": "amd_l_preprocess",
+          "calls": 752
+        }
+      ],
+      "unreached_lines": [],
+      "branch_counts": [
+        {
+          "line": 56,
+          "counts": [
+            66120,
+            752
+          ]
+        },
+        {
+          "line": 61,
+          "counts": [
+            66120,
+            752
+          ]
+        },
+        {
+          "line": 64,
+          "counts": [
+            2482886,
+            66120
+          ]
+        },
+        {
+          "line": 67,
+          "counts": [
+            2476966,
+            5920
+          ]
+        },
+        {
+          "line": 81,
+          "counts": [
+            66120,
+            752
+          ]
+        },
+        {
+          "line": 85,
+          "counts": [
+            66120,
+            752
+          ]
+        },
+        {
+          "line": 96,
+          "counts": [
+            66120,
+            752
+          ]
+        },
+        {
+          "line": 99,
+          "counts": [
+            2482886,
+            66120
+          ]
+        },
+        {
+          "line": 102,
+          "counts": [
+            2476966,
+            5920
+          ]
+        }
+      ]
+    },
+    "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/amd_defaults.c": {
+      "sha256": "0c8c7acfddaaa6a1c1bfc1a50e6b79fce07be1fbb6269e3de181d55fa51ee008",
+      "lines": 7,
+      "lines_reached": 7,
+      "branches": 4,
+      "branches_reached": 3,
+      "functions": [
+        {
+          "function": "amd_l_defaults",
+          "calls": 742
+        }
+      ],
+      "unreached_lines": [],
+      "branch_counts": [
+        {
+          "line": 28,
+          "counts": [
+            742,
+            0
+          ]
+        },
+        {
+          "line": 30,
+          "counts": [
+            3710,
+            742
+          ]
+        }
+      ]
+    }
+  },
+  "unexplained": 0
+}

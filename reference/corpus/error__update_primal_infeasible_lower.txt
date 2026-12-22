@@ -1,0 +1,13 @@
+OSQP_REFERENCE_V1
+1 2
+P 1
+0 0 1
+q 0
+A 2
+0 0 1
+1 0 1
+l 1 -1e+30
+u 1e+30 0
+settings 0
+calls 1
+update_data_vec l 2e+30 2e+30

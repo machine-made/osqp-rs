@@ -1,0 +1,18 @@
+OSQP_REFERENCE_V1
+1 2
+P 1
+0 0 1
+q 0
+A 2
+0 0 1
+1 0 1
+l 1 -1e+30
+u 1e+30 0
+settings 7
+adaptive_rho 0
+check_termination 0
+eps_abs 1e-08
+eps_dual_inf 1e-08
+eps_prim_inf 1e-08
+eps_rel 1e-08
+max_iter 55

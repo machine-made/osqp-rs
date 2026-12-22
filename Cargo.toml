@@ -1,0 +1,100 @@
+# SPDX-License-Identifier: Apache-2.0
+[package]
+name = "osqp-rs"
+version = "0.0.1"
+edition = "2024"
+rust-version = "1.99.1"
+publish = false
+license = "Apache-2.0"
+description = "A pure Rust port of the OSQP 1.0.0 quadratic program solver, with the direct solver and polishing"
+repository = "https://github.com/machine-made/osqp-rs"
+readme = "README.md"
+keywords = ["osqp", "quadratic-program", "optimization", "solver", "convex"]
+categories = ["mathematics", "science"]
+# The package holds no reference data and no vendored C source. A pattern
+# without a leading slash matches in every folder, so the root files have one.
+include = [
+    "/src/**",
+    "/examples/**",
+    "/benches/**",
+    "/README.md",
+    "/LICENSE",
+    "/NOTICE",
+    "/THIRD-PARTY-NOTICES",
+    "/CHANGELOG.md",
+    "/CONTRACT.md",
+    "/Cargo.toml",
+]
+
+# The crates.io name `osqp` belongs to the bindings of the C library.
+# Code still says `use osqp::...`.
+[lib]
+name = "osqp"
+
+[dependencies]
+# Typed errors keep validation failures available to callers.
+thiserror = "2"
+
+[features]
+internals = []
+
+[dev-dependencies]
+# Read the frozen JSON outputs without adding JSON to the library API.
+serde_json = { version = "1", features = ["float_roundtrip"] }
+# Check CSC invariants across generated matrices.
+proptest = "1.12"
+# Time the public kernel paths against a recorded baseline.
+criterion = { version = "0.8", default-features = false, features = ["cargo_bench_support"] }
+
+[[bench]]
+name = "kernels"
+harness = false
+required-features = ["internals"]
+
+[[test]]
+name = "amd"
+required-features = ["internals"]
+
+[[test]]
+name = "determinism"
+required-features = ["internals"]
+
+[[test]]
+name = "kernels"
+required-features = ["internals"]
+
+[[test]]
+name = "kkt"
+required-features = ["internals"]
+
+[[test]]
+name = "linsys"
+required-features = ["internals"]
+
+[[test]]
+name = "properties"
+required-features = ["internals"]
+
+[[test]]
+name = "qdldl"
+required-features = ["internals"]
+
+# The fuzz crate links the fuzzer runtime. Keep it out of this build.
+[workspace]
+exclude = ["fuzz"]
+
+[lints.rust]
+unsafe_code = "deny"
+missing_docs = "deny"
+# Proof harnesses use cfg(kani). Declare it so the stable build accepts the attribute.
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(kani)'] }
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+indexing_slicing = "deny"
+arithmetic_side_effects = "deny"
+float_cmp = "deny"

@@ -1,0 +1,4 @@
+{
+  "setup_error": 4,
+  "error": "KKT matrix factorization.\u000aThe problem seems to be non-convex."
+}

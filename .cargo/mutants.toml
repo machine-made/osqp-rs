@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: Apache-2.0
+# The corpus trace takes about 175 s. Skip it here.
+# Proof harnesses are not in the test build. Skip their mutants.
+# scripts/heavy_checks.sh sets the per-mutant timeout. This file has no absolute timeout key.
+test_tool = "nextest"
+features = ["internals"]
+additional_cargo_args = ["--locked"]
+additional_cargo_test_args = ["-E", "not test(=trace_hashes_match_the_corpus)"]
+exclude_re = [
+  "prove_workspace_size_fits",
+  "prove_position_accepts_in_slice_indexes",
+  "prove_column_pointers_stay_monotone",
+]

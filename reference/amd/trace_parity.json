@@ -1,0 +1,79 @@
+{
+  "tool": "parity",
+  "version": 1,
+  "pass": true,
+  "inputs": {
+    "reference": {
+      "path": "trace-reference.json",
+      "sha256": "7c7f087a522f7fe92d180c33440cbb0c553c78c1561d0c91e91d39d4aaf5005c"
+    },
+    "candidate": {
+      "path": "trace-candidate.json",
+      "sha256": "7c7f087a522f7fe92d180c33440cbb0c553c78c1561d0c91e91d39d4aaf5005c"
+    },
+    "config": {
+      "path": "trace-tolerances.json",
+      "sha256": "25a1379322e8ca864ddcf84f7a003f83e58fb3c7ed2416bb5ca4dcd5a3e19141"
+    }
+  },
+  "summary": {
+    "fields": 2,
+    "fields_failed": 0,
+    "values": 14697,
+    "failures": 0,
+    "max_rel_err": 0.0,
+    "max_ulp": 0
+  },
+  "fields": [
+    {
+      "name": "p",
+      "pass": true,
+      "count": 14299,
+      "failures": 0,
+      "tolerance": {
+        "rtol": 0.0,
+        "atol": 0.0,
+        "precision": "f64",
+        "signed_zero": "strict",
+        "reason": "All permutations and status codes are integers and must equal the pinned C call exactly.",
+        "ulp": 0
+      },
+      "max_abs_err": 0.0,
+      "max_rel_err": 0.0,
+      "max_ulp": 0,
+      "worst_abs_index": null,
+      "worst_rel_index": null,
+      "nonfinite_mismatch": 0,
+      "sign_mismatch": 0,
+      "subnormal_in_ref": 0,
+      "subnormal_flushed": 0,
+      "int_mismatch": 0,
+      "first_failures": []
+    },
+    {
+      "name": "status",
+      "pass": true,
+      "count": 398,
+      "failures": 0,
+      "tolerance": {
+        "rtol": 0.0,
+        "atol": 0.0,
+        "precision": "f64",
+        "signed_zero": "strict",
+        "reason": "All permutations and status codes are integers and must equal the pinned C call exactly.",
+        "ulp": 0
+      },
+      "max_abs_err": 0.0,
+      "max_rel_err": 0.0,
+      "max_ulp": 0,
+      "worst_abs_index": null,
+      "worst_rel_index": null,
+      "nonfinite_mismatch": 0,
+      "sign_mismatch": 0,
+      "subnormal_in_ref": 0,
+      "subnormal_flushed": 0,
+      "int_mismatch": 0,
+      "first_failures": []
+    }
+  ]
+}

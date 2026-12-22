@@ -1,0 +1,13 @@
+OSQP_REFERENCE_V1
+2 2
+P 2
+0 0 1
+1 1 2
+q -1 2
+A 2
+0 0 1
+1 1 1
+l -1e+30 -1e+30
+u 1e+30 0
+settings 1
+adaptive_rho 0

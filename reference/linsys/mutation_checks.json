@@ -1,0 +1,14 @@
+{
+  "permute_KKT_map": {
+    "case": "case_144.txt",
+    "result": "bytes differ"
+  },
+  "LDLSolve_permute": {
+    "case": "arrow_6.txt",
+    "result": "bytes differ"
+  },
+  "rho_inv_scale": {
+    "case": "repeat_rho.txt",
+    "result": "bytes differ"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "cases": 742,
+  "routines": {
+    "amd_l_order": {
+      "cases": 742,
+      "values": 78750,
+      "nan_only_differences": 0,
+      "failures": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0
+    },
+    "amd_l1": {
+      "cases": 702,
+      "values": 4133544,
+      "nan_only_differences": 0,
+      "failures": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0
+    },
+    "amd_l2": {
+      "cases": 702,
+      "values": 4133544,
+      "nan_only_differences": 0,
+      "failures": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0
+    },
+    "amd_l_aat": {
+      "cases": 736,
+      "values": 141776,
+      "nan_only_differences": 0,
+      "failures": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0
+    },
+    "amd_l_postorder": {
+      "cases": 742,
+      "values": 252672,
+      "nan_only_differences": 0,
+      "failures": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0
+    },
+    "amd_l_post_tree": {
+      "cases": 742,
+      "values": 190246,
+      "nan_only_differences": 0,
+      "failures": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0
+    },
+    "amd_l_valid": {
+      "cases": 742,
+      "values": 742,
+      "nan_only_differences": 0,
+      "failures": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0
+    },
+    "amd_l_preprocess": {
+      "cases": 736,
+      "values": 2664254,
+      "nan_only_differences": 0,
+      "failures": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0
+    },
+    "amd_l_defaults": {
+      "cases": 742,
+      "values": 3710,
+      "nan_only_differences": 0,
+      "failures": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0
+    }
+  },
+  "rule": "Every integer and double bit is exact; NaNs compare as a class."
+}

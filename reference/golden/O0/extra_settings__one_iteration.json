@@ -1,0 +1,17 @@
+{
+  "status_val": 7,
+  "status": "maximum iterations reached",
+  "iter": 1,
+  "x": [1.8205514754715593, -0.69468218816292393, 2.1671228895646348, 0.7066747214914384, 1.2752981988015162],
+  "y": [0.38657550206173397, 0, 0.13225289288825351, 0, 0.044086455376099502, 0, 0],
+  "obj_val": -2.6482907654387597,
+  "prim_res": 2.1001823026179927,
+  "dual_res": 0.88701341215541396,
+  "rho_estimate": 0.15600124626095854,
+  "prim_inf_cert": null,
+  "dual_inf_cert": null,
+  "status_polish": 0,
+  "rho_updates": 0,
+  "warm_start_previous": 0,
+  "warm_start_status": 0
+}

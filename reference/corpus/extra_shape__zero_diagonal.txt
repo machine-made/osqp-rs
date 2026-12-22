@@ -1,0 +1,13 @@
+OSQP_REFERENCE_V1
+2 2
+P 2
+0 0 0
+1 1 1
+q 1 -1
+A 2
+0 0 1
+1 1 1
+l 0 -1
+u 1 1
+settings 1
+polishing 1

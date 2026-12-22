@@ -1,0 +1,17 @@
+{
+  "status_val": 7,
+  "status": "maximum iterations reached",
+  "iter": 5,
+  "x": [1.0777565127086759, -1.0146919370943546],
+  "y": [0, 0],
+  "obj_val": -1.4967611093501083,
+  "prim_res": 0,
+  "dual_res": 0.077756512708675993,
+  "rho_estimate": 9.9999999999999995e-07,
+  "prim_inf_cert": null,
+  "dual_inf_cert": null,
+  "status_polish": 0,
+  "rho_updates": 0,
+  "warm_start_previous": 0,
+  "warm_start_status": 0
+}

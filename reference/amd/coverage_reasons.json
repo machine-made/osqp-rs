@@ -1,0 +1,22 @@
+{
+  "amd_order.c": {
+    "78": "The n or nz size_t byte overflow guard needs counts beyond the allocated case storage. Rust checks this bound without allocating.",
+    "79": "The n or nz size_t byte overflow guard needs counts beyond the allocated case storage. Rust checks this bound without allocating.",
+    "99": "Only failure of the Len or Pinv allocation enters this cleanup path.",
+    "100": "Only failure of the Len or Pinv allocation enters this cleanup path.",
+    "101": "Only failure of the Len or Pinv allocation enters this cleanup path.",
+    "102": "Only failure of the Len or Pinv allocation enters this cleanup path.",
+    "116": "Only failure of the Rp or Ri allocation enters this cleanup path.",
+    "117": "Only failure of the Rp or Ri allocation enters this cleanup path.",
+    "118": "Only failure of the Rp or Ri allocation enters this cleanup path.",
+    "119": "Only failure of the Rp or Ri allocation enters this cleanup path.",
+    "120": "Only failure of the Rp or Ri allocation enters this cleanup path.",
+    "121": "Only failure of the Rp or Ri allocation enters this cleanup path.",
+    "169": "The S cleanup path needs allocation failure or a size overflow beyond this corpus storage. Rust checks the size bounds without allocating.",
+    "170": "The S cleanup path needs allocation failure or a size overflow beyond this corpus storage. Rust checks the size bounds without allocating.",
+    "171": "The S cleanup path needs allocation failure or a size overflow beyond this corpus storage. Rust checks the size bounds without allocating.",
+    "172": "The S cleanup path needs allocation failure or a size overflow beyond this corpus storage. Rust checks the size bounds without allocating.",
+    "173": "The S cleanup path needs allocation failure or a size overflow beyond this corpus storage. Rust checks the size bounds without allocating.",
+    "174": "The S cleanup path needs allocation failure or a size overflow beyond this corpus storage. Rust checks the size bounds without allocating."
+  }
+}

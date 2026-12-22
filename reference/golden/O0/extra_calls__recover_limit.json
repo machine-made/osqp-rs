@@ -1,0 +1,37 @@
+{
+  "first": {
+  "status_val": 7,
+  "status": "maximum iterations reached",
+  "iter": 1,
+  "x": [-1.4545441322326074],
+  "y": [-0.24545441322326075],
+  "obj_val": -0.39669481592645295,
+  "prim_res": 2.4545441322326074,
+  "dual_res": 0.69999854545586815,
+  "rho_estimate": 0.18725647929244041,
+  "prim_inf_cert": null,
+  "dual_inf_cert": null,
+  "status_polish": 0,
+  "rho_updates": 0,
+  "warm_start_previous": 0,
+  "warm_start_status": 0
+}
+,  "calls": [{"call": "update_settings 2 max_iter 4000 eps_abs 1e-8", "return_code": 0, "error": null}, {"call": "cold_start", "return_code": 0, "error": null}],
+  "second": {
+  "status_val": 1,
+  "status": "solved",
+  "iter": 50,
+  "x": [0.99920715625936685],
+  "y": [-1.9992071563292224],
+  "obj_val": 1.4984146268193324,
+  "prim_res": 0.00079284374063315344,
+  "dual_res": 6.9855454754019775e-11,
+  "rho_estimate": 476.3460164405634,
+  "prim_inf_cert": null,
+  "dual_inf_cert": null,
+  "status_polish": 0,
+  "rho_updates": 0,
+  "warm_start_previous": 0,
+  "warm_start_status": 0
+}
+}

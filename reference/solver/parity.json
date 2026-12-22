@@ -1,0 +1,761 @@
+{
+  "branch_groups": {
+    "claim": "Observable branch groups only; source branch coverage is not measured.",
+    "excluded": [
+      "time limit exit (timers disabled)",
+      "interrupts"
+    ],
+    "observed": {
+      "dual infeasible": 36,
+      "dual infeasible inaccurate": 2,
+      "maximum iterations reached": 30,
+      "primal infeasible": 134,
+      "primal infeasible inaccurate": 2,
+      "problem non convex": 2,
+      "rho_unchanged": 728,
+      "rho_updated": 110,
+      "scaling_off": 122,
+      "scaling_on": 716,
+      "solved": 630,
+      "solved inaccurate": 2
+    },
+    "statuses_reached": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9
+    ]
+  },
+  "build_levels": {
+    "O0": {
+      "calls": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "calls[].call": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 63
+      },
+      "calls[].error": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 63
+      },
+      "calls[].return_code": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 63
+      },
+      "dual_inf_cert": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 306
+      },
+      "dual_res": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 305
+      },
+      "first.dual_inf_cert": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "first.dual_res": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "first.iter": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "first.obj_val": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "first.prim_inf_cert": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 84
+      },
+      "first.prim_res": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "first.rho_estimate": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "first.rho_updates": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "first.status": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "first.status_polish": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "first.status_val": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "first.warm_start_previous": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "first.warm_start_status": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "first.x": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "first.y": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 56
+      },
+      "iter": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 305
+      },
+      "obj_val": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 305
+      },
+      "prim_inf_cert": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 323
+      },
+      "prim_res": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 305
+      },
+      "rho_estimate": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 305
+      },
+      "rho_updates": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 305
+      },
+      "second.dual_inf_cert": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "second.dual_res": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "second.iter": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "second.obj_val": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "second.prim_inf_cert": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 80
+      },
+      "second.prim_res": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "second.rho_estimate": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "second.rho_updates": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "second.status": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "second.status_polish": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "second.status_val": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "second.warm_start_previous": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "second.warm_start_status": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "second.x": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "second.y": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 60
+      },
+      "status": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 305
+      },
+      "status_polish": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 305
+      },
+      "status_val": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 305
+      },
+      "warm_start_previous": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 305
+      },
+      "warm_start_status": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 305
+      },
+      "x": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 5063
+      },
+      "y": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 7469
+      }
+    },
+    "O2": {
+      "calls": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "calls[].call": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 63
+      },
+      "calls[].error": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 63
+      },
+      "calls[].return_code": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 63
+      },
+      "dual_inf_cert": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 306
+      },
+      "dual_res": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 305
+      },
+      "first.dual_inf_cert": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "first.dual_res": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "first.iter": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "first.obj_val": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "first.prim_inf_cert": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 84
+      },
+      "first.prim_res": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "first.rho_estimate": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "first.rho_updates": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "first.status": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "first.status_polish": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "first.status_val": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "first.warm_start_previous": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "first.warm_start_status": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "first.x": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "first.y": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 56
+      },
+      "iter": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 305
+      },
+      "obj_val": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 305
+      },
+      "prim_inf_cert": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 323
+      },
+      "prim_res": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 305
+      },
+      "rho_estimate": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 305
+      },
+      "rho_updates": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 305
+      },
+      "second.dual_inf_cert": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "second.dual_res": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "second.iter": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "second.obj_val": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "second.prim_inf_cert": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 80
+      },
+      "second.prim_res": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "second.rho_estimate": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "second.rho_updates": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "second.status": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "second.status_polish": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "second.status_val": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "second.warm_start_previous": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "second.warm_start_status": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "second.x": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 57
+      },
+      "second.y": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 60
+      },
+      "status": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 305
+      },
+      "status_polish": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 305
+      },
+      "status_val": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 305
+      },
+      "warm_start_previous": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 305
+      },
+      "warm_start_status": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 305
+      },
+      "x": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 5063
+      },
+      "y": {
+        "failures": 0,
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "max_ulp": 0,
+        "values": 7469
+      }
+    }
+  },
+  "cases": 724,
+  "excluded": {},
+  "failures": [],
+  "inputs_sha256": {
+    "manifest": "49915cad377f7f61019fc7008d95d976757282179bc296746e950bac7143e1a2",
+    "spread": "b8e1f51f502e63459cee3e0bf5d5af46935dd3b248d86e693f35ca4061687eea",
+    "tolerances": "677276343f96227a2b175ae9544c2a0d90a2f0f4f2155453ff4dadcb82a9a6a7"
+  },
+  "mismatches": 0,
+  "out_of_scope": 0,
+  "polish_outcomes": {
+    "O0": {
+      "-1": 2,
+      "0": 2,
+      "1": 18,
+      "2": 4
+    },
+    "O2": {
+      "-1": 2,
+      "0": 2,
+      "1": 18,
+      "2": 4
+    }
+  },
+  "routines": {
+    "solver_core": {
+      "builds": 2,
+      "cases": 724,
+      "failures": 0,
+      "max_absolute_error": 0.0,
+      "max_relative_error": 0.0,
+      "max_ulp": 0,
+      "values": 37048
+    }
+  },
+  "setup_rejections": 66
+}

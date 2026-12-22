@@ -1,0 +1,18 @@
+2 8
+0x1.0c6f7a0b5ed8dp-20 0x1.0000000000000p+0
+1 0
+2 2
+0 1 2
+0 1
+0x1.73262bbdba63dp+1 0x1.4fb3d5f16677ep+1
+0 1 2
+0 0
+0x1.ad1c6b752b260p-3 -0x1.6cb268eff4edcp-2
+3
+solve
+5
+0x0.0p+0 0x0.0p+0 0x0.0p+0 0x0.0p+0 0x0.0p+0 0x0.0p+0 0x0.0p+0 0x0.0p+0 0x0.0p+0 0x0.0p+0
+warm_start
+0x1.c9d3aea411080p-1 0x1.2ea0fc699160ep-1
+update_settings
+0x1.0c6f7a0b5ed8dp-20 0x1.0000000000000p+0

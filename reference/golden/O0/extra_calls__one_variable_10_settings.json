@@ -1,0 +1,37 @@
+{
+  "first": {
+  "status_val": 1,
+  "status": "solved",
+  "iter": 50,
+  "x": [0.99920715625936685],
+  "y": [-1.9992071563292224],
+  "obj_val": 1.4984146268193324,
+  "prim_res": 0.00079284374063315344,
+  "dual_res": 6.9855454754019775e-11,
+  "rho_estimate": 476.3460164405634,
+  "prim_inf_cert": null,
+  "dual_inf_cert": null,
+  "status_polish": 0,
+  "rho_updates": 0,
+  "warm_start_previous": 0,
+  "warm_start_status": 0
+}
+,  "calls": [{"call": "update_settings 4 alpha 1.9 polishing 1 polish_refine_iter 5 check_termination 7", "return_code": 0, "error": null}],
+  "second": {
+  "status_val": 1,
+  "status": "solved",
+  "iter": 70,
+  "x": [1],
+  "y": [-2],
+  "obj_val": 1.5,
+  "prim_res": 0,
+  "dual_res": 0,
+  "rho_estimate": 0.14100724842470966,
+  "prim_inf_cert": null,
+  "dual_inf_cert": null,
+  "status_polish": 1,
+  "rho_updates": 0,
+  "warm_start_previous": 0,
+  "warm_start_status": 0
+}
+}

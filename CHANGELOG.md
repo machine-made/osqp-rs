@@ -1,0 +1,81 @@
+# Changelog
+
+## Unreleased
+
+- Added `Solver::solve_with`, which calls a monitor after each iteration, so a caller can show progress or stop at a deadline and keep the answer so far
+- Removed the hosted workflows and the update bot settings, and added `scripts/check.sh` and `scripts/secret_scan.sh`, which run the checks on a local machine
+- Fixed the AMD and linear-system reference checks on machines without the optional `jobscope` wrapper, and made the AMD trace check read `OSQP_REFERENCE_BUILD_ROOT`
+- Added a statement that this is an independent port, a list of the two results that differ from C on purpose, and the one real problem on which both programs stop with an error
+- Changed the status when the iterate overflows: x or y with a NaN or an infinity is reported as `problem non convex`, never as `solved`; C can report `solved` with x = NaN
+- Changed a repeated solve to start from the unsolved status, so a solve that stops at the iteration limit no longer repeats the status of the solve before it, as C does
+- Fixed `get_solution` after a linear-system error in the polish step: it returns the solution found before polishing, as C does
+- Kept the seven parity modules behind the opt-in `internals` feature, and ran all five fuzz targets in the heavy check.
+- Dropped the L check and subtracted four entries per ADMM step. Median solve ratio to C at -O2 is 1.220. The largest peak memory ratio is 1.729.
+- Cut the peak memory: the solver and the polish step share each matrix pattern and no longer keep a second KKT matrix. On the real problems, the largest peak ratio to C at -O2 falls from 1.78 to 1.20 on one test machine; results keep the same bits
+- Changed the fuzz check to remove the nightly toolchain and `cargo-fuzz` that it installed when the run ends, also after a failed target, and to keep any that were already installed
+- Changed fuzz and mutation checks to run by hand through `scripts/heavy_checks.sh`, with logs and shard summaries
+- Added a speed and memory comparison with the C library on 249 pairs of real and generated problems, with the timing driver, the build script, the case generator and the saved results in `reference/perf/`; the first measurement gave a Rust solve time of about 1.6 times the C time (median, C at -O2); the entries above give the current numbers
+- Added a Maros-Meszaros comparison for problems inside the size limits, with the manifest and the pair results
+- Added a README for a first reader, `docs/PARITY.md` with the cases, builds, tolerance and command of each parity group, and three examples that assert their known answers
+- Added a test that keeps the first Rust block of the README equal to `examples/quickstart.rs`
+- Added `scripts/check_public_text.py`, which scans the tracked text for internal words, home paths, email addresses and tool names
+- Changed the crate documentation to describe the solver and to mark the seven kernel modules as parity entry points with no stability promise
+- Renamed the package to `osqp-rs`, because the name `osqp` on crates.io belongs to the C bindings; the library is still `osqp` in code
+- Added `mise run check`, one command for format, lints, tests, dependency audit, documentation and source rules
+- Changed the package metadata and limited the package to the source, examples, benchmarks, licence and contract files
+- Changed the status and contract text to drop the sentences that said the solver and the port licence were still to come
+- Removed an unused tool settings file from the tree
+- Fixed a wrong `solved` status that comes from C: when x or y overflows to NaN or infinity, the status is now `problem non convex`
+- Added solver property tests, solve fuzz targets, an update-offset proof harness, and hand-run checks for them
+- Added vector, matrix, rho, and settings updates with C validation and failure state behavior
+- Added warm and cold starts with scaled iterates and previous-solution replay
+- Added checked partial matrix updates with unit tests for offsets and repeated entries
+- Added exact parity on all 724 frozen solver cases and 66 setup rejections, with a saved report and thread byte comparisons
+- Added solution polishing with active-set reduction, iterative refinement, and C residual acceptance rules
+- Added exact solve parity on 584 frozen outputs, including all 52 polishing outputs, and analytic polish checks
+- Added a typed polish linear-system error with its C code and backend cause
+- Removed the polishing setting rejection so every validated setting reaches setup
+- Added exact solve parity on 532 frozen outputs and matching C codes and text for 66 setup rejections
+- Added scalar rho, automatic rho intervals, KKT-error adaptation, and all validated settings except polishing
+- Added solution retrieval without setup-time solution allocation
+- Fixed a stale status that comes from C: each `solve` now starts from `unsolved`, so a solve that stops at the iteration limit no longer repeats the status of the previous solve
+- Fixed `get_solution` after a failed polish: it returns the solution found before polishing, as in C, and no longer returns zeros or the previous solution
+- Fixed scaled termination residuals and the C objective sentinel on the nonconvex exit
+- Changed solution retrieval to borrow the solver mutably for C certificate normalization and iterate reset without allocated storage
+- Added the default direct solver with Ruiz scaling, ADMM, adaptive rho, termination checks, and infeasibility certificates
+- Added exact solver parity on 90 frozen outputs, named errors for unsupported settings, and solution byte checks across thread counts
+- Added fuzz targets for the case reader, CSC construction, and AMD ordering, with a seed corpus
+- Added proof harnesses for the AMD workspace size, the AMD index bound, and CSC pointer order
+- Added fuzz, proof, Miri, and mutation checks that are started by hand
+- Added compiling examples on the public items that lacked one
+- Added the QDLDL linear-system wrapper with exact C parity for init, solve, updates, and the solver trace
+- Added public kernel path benchmarks and six denied Clippy lints that catch panics
+- Added nine AMD ordering routines with exact C work arrays and Info bits, typed pattern errors, and a 398-call solver trace
+- Added AMD properties, per-output parity rules, source defect checks, and a C counterexample showing that A and its transpose can give different permutations
+- Added CSC helpers and upper KKT assembly with exact C parity on 336 cases per routine at two optimization levels
+- Added KKT reference hashes, output spread, branch counts, safe updates, algebraic properties, and corruption checks
+- Added five QDLDL routines with exact C parity on at least 300 cases each at two optimization levels
+- Added QDLDL reference hashes, compiler spread, partial error checks, algebraic properties, and one-bit defect checks
+- Added 48 vector and sparse kernels with exact C parity on 1,576 cases at two optimization levels; NaNs compare as a class
+- Added kernel hashes, compiler spread counts, corruption self-tests, algebraic properties, and safe object alias branches
+- Added the port contract, per-field output tolerances, and all 11 status types
+- Added validated settings, CSC matrices, problem data, and the full case reader
+- Added corpus, golden, validation, and property tests, with Rust CI gates
+- Added 135 reference cases for settings, matrix shapes, updates, warm starts, cold starts, and API errors
+- Added source line, function, and branch counts from a separate gcov build, with reasons for uncalled functions
+- Added a missing-reason self-test and a closed-form check for a linear cost update
+- Improved AMD ordering so an out-of-range index or an overflowing count returns a typed error
+- Improved QDLDL factor and solve speed by building an index error only on failure and indexing the forward loop lower already checked
+- Improved QDLDL, KKT and CSC helpers so an out-of-range index or an overflowing count returns a typed error
+- Improved reference checks to keep all existing case and golden bytes unchanged
+- Changed the crate contract to name the production-kernel class, the determinism class, and the public routine modules
+- Changed `CscMatrix`, `Problem`, `Settings`, `Kkt`, `Symbolic`, `Pattern`, and `LinSys` so a later field stays compatible
+- Changed the minimum supported Rust version to 1.99.1
+- Changed vector and CSC kernels so an out-of-range index or an overflowing count returns a typed error
+
+## 0.0.1
+
+- Added unchanged OSQP 1.0.0 and QDLDL 0.1.8 source files with source hashes and licence texts
+- Added 260 fixed input cases and golden outputs from two gcc builds
+- Added byte checks, corruption self-tests, output spread, and solver branch counts
+- Added the analytic lower-bound check and the actual build commands

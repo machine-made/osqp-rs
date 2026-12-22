@@ -1,0 +1,10 @@
+OSQP_REFERENCE_V1
+1 0
+P 1
+0 0 1
+q -1
+A 0
+l 
+u 
+settings 1
+check_termination 25

@@ -1,0 +1,37 @@
+{
+  "first": {
+  "status_val": 1,
+  "status": "solved",
+  "iter": 50,
+  "x": [0.99920715625936685],
+  "y": [-1.9992071563292224],
+  "obj_val": 1.4984146268193324,
+  "prim_res": 0.00079284374063315344,
+  "dual_res": 6.9855454754019775e-11,
+  "rho_estimate": 476.3460164405634,
+  "prim_inf_cert": null,
+  "dual_inf_cert": null,
+  "status_polish": 0,
+  "rho_updates": 0,
+  "warm_start_previous": 0,
+  "warm_start_status": 0
+}
+,  "calls": [{"call": "update_data_mat P 1 0 0 -1", "return_code": 1, "error": "new KKT matrix is not quasidefinite"}, {"call": "update_data_mat P 1 0 0 1", "return_code": 0, "error": null}],
+  "second": {
+  "status_val": 1,
+  "status": "solved",
+  "iter": 25,
+  "x": [0.99998442002881527],
+  "y": [-1.9999844200303738],
+  "obj_val": 1.4999688401789983,
+  "prim_res": 1.5579971184731534e-05,
+  "dual_res": 1.5585310819687948e-12,
+  "rho_estimate": 447.13523810778327,
+  "prim_inf_cert": null,
+  "dual_inf_cert": null,
+  "status_polish": 0,
+  "rho_updates": 0,
+  "warm_start_previous": 0,
+  "warm_start_status": 0
+}
+}

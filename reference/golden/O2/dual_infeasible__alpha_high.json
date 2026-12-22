@@ -1,0 +1,17 @@
+{
+  "status_val": 5,
+  "status": "dual infeasible",
+  "iter": 25,
+  "x": null,
+  "y": null,
+  "obj_val": -1e+30,
+  "prim_res": 2.4118662622640841e-10,
+  "dual_res": 1,
+  "rho_estimate": 9.9999999999999995e-07,
+  "prim_inf_cert": null,
+  "dual_inf_cert": [1],
+  "status_polish": 0,
+  "rho_updates": 0,
+  "warm_start_previous": 0,
+  "warm_start_status": 0
+}

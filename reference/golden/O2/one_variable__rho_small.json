@@ -1,0 +1,17 @@
+{
+  "status_val": 1,
+  "status": "solved",
+  "iter": 75,
+  "x": [1.0000013557045744],
+  "y": [-2.0000013558314271],
+  "obj_val": 1.5000027114100676,
+  "prim_res": 1.3557045743795015e-06,
+  "dual_res": 1.2685275052604084e-10,
+  "rho_estimate": 15321.382458701675,
+  "prim_inf_cert": null,
+  "dual_inf_cert": null,
+  "status_polish": 0,
+  "rho_updates": 1,
+  "warm_start_previous": 0,
+  "warm_start_status": 0
+}

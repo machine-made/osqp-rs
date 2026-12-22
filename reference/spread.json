@@ -1,0 +1,482 @@
+{
+  "builds": [
+    "O0",
+    "O2"
+  ],
+  "cases": 395,
+  "fields": {
+    "calls[0].call": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 0,
+      "value_mismatches": 0
+    },
+    "calls[0].error": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 0,
+      "value_mismatches": 0
+    },
+    "calls[0].return_code": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 57,
+      "value_mismatches": 0
+    },
+    "calls[1].call": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 0,
+      "value_mismatches": 0
+    },
+    "calls[1].error": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 0,
+      "value_mismatches": 0
+    },
+    "calls[1].return_code": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 4,
+      "value_mismatches": 0
+    },
+    "calls[2].call": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 0,
+      "value_mismatches": 0
+    },
+    "calls[2].error": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 0,
+      "value_mismatches": 0
+    },
+    "calls[2].return_code": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 1,
+      "value_mismatches": 0
+    },
+    "calls[3].call": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 0,
+      "value_mismatches": 0
+    },
+    "calls[3].error": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 0,
+      "value_mismatches": 0
+    },
+    "calls[3].return_code": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 1,
+      "value_mismatches": 0
+    },
+    "dual_inf_cert": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 20,
+      "value_mismatches": 0
+    },
+    "dual_res": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 305,
+      "value_mismatches": 0
+    },
+    "error": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 0,
+      "value_mismatches": 0
+    },
+    "first.dual_inf_cert": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 0,
+      "value_mismatches": 0
+    },
+    "first.dual_res": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 57,
+      "value_mismatches": 0
+    },
+    "first.iter": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 57,
+      "value_mismatches": 0
+    },
+    "first.obj_val": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 57,
+      "value_mismatches": 0
+    },
+    "first.prim_inf_cert": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 54,
+      "value_mismatches": 0
+    },
+    "first.prim_res": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 57,
+      "value_mismatches": 0
+    },
+    "first.rho_estimate": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 57,
+      "value_mismatches": 0
+    },
+    "first.rho_updates": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 57,
+      "value_mismatches": 0
+    },
+    "first.status": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 0,
+      "value_mismatches": 0
+    },
+    "first.status_polish": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 57,
+      "value_mismatches": 0
+    },
+    "first.status_val": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 57,
+      "value_mismatches": 0
+    },
+    "first.warm_start_previous": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 57,
+      "value_mismatches": 0
+    },
+    "first.warm_start_status": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 57,
+      "value_mismatches": 0
+    },
+    "first.x": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 30,
+      "value_mismatches": 0
+    },
+    "first.y": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 29,
+      "value_mismatches": 0
+    },
+    "iter": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 305,
+      "value_mismatches": 0
+    },
+    "obj_val": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 305,
+      "value_mismatches": 0
+    },
+    "prim_inf_cert": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 36,
+      "value_mismatches": 0
+    },
+    "prim_res": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 305,
+      "value_mismatches": 0
+    },
+    "rho_estimate": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 305,
+      "value_mismatches": 0
+    },
+    "rho_updates": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 305,
+      "value_mismatches": 0
+    },
+    "second.dual_inf_cert": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 0,
+      "value_mismatches": 0
+    },
+    "second.dual_res": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 57,
+      "value_mismatches": 0
+    },
+    "second.iter": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 57,
+      "value_mismatches": 0
+    },
+    "second.obj_val": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 57,
+      "value_mismatches": 0
+    },
+    "second.prim_inf_cert": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 46,
+      "value_mismatches": 0
+    },
+    "second.prim_res": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 57,
+      "value_mismatches": 0
+    },
+    "second.rho_estimate": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 57,
+      "value_mismatches": 0
+    },
+    "second.rho_updates": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 57,
+      "value_mismatches": 0
+    },
+    "second.status": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 0,
+      "value_mismatches": 0
+    },
+    "second.status_polish": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 57,
+      "value_mismatches": 0
+    },
+    "second.status_val": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 57,
+      "value_mismatches": 0
+    },
+    "second.warm_start_previous": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 57,
+      "value_mismatches": 0
+    },
+    "second.warm_start_status": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 57,
+      "value_mismatches": 0
+    },
+    "second.x": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 34,
+      "value_mismatches": 0
+    },
+    "second.y": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 37,
+      "value_mismatches": 0
+    },
+    "setup_error": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 33,
+      "value_mismatches": 0
+    },
+    "status": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 0,
+      "value_mismatches": 0
+    },
+    "status_polish": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 305,
+      "value_mismatches": 0
+    },
+    "status_val": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 305,
+      "value_mismatches": 0
+    },
+    "warm_start_previous": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 305,
+      "value_mismatches": 0
+    },
+    "warm_start_status": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 305,
+      "value_mismatches": 0
+    },
+    "x": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 5025,
+      "value_mismatches": 0
+    },
+    "y": {
+      "max_absolute": 0.0,
+      "max_absolute_case": null,
+      "max_relative": 0.0,
+      "max_relative_case": null,
+      "numeric_pairs": 7431,
+      "value_mismatches": 0
+    }
+  },
+  "relative_difference": "abs(a-b) / max(abs(a), abs(b)); zero when both are zero"
+}

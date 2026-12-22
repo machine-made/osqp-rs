@@ -1,0 +1,19 @@
+{
+  "version": "QDLDL 0.1.8 in OSQP 1.0.0",
+  "compiler": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "flags": [
+    "-O0 -ffp-contract=off",
+    "-O2 -ffp-contract=off"
+  ],
+  "types": [
+    "long long",
+    "double",
+    "unsigned char"
+  ],
+  "source_sha256": {
+    "vendor/osqp/qdldl/src/qdldl.c": "ecbc2e131ac5b76b8afe5e5ea244bb966b1bedc10ae12b087d39ce3a982844a7",
+    "vendor/osqp/qdldl/include/qdldl.h": "fe0d03d6517e8a26339ae9dcbf978e3f05b8824672ab341c27798e0ff412cf65",
+    "vendor/osqp/qdldl/configure/qdldl_types.h.in": "e312331514ded83f701f32014f832f799e56f306d125958abbf2ce826b02fe7a",
+    "vendor/osqp/qdldl/configure/qdldl_version.h.in": "14f6758bb679c7db81954af3c041f37932fef05e3616c7b7fe340ed0ae3e5cff"
+  }
+}

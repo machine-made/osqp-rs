@@ -1,0 +1,8 @@
+{
+  "VALUES__polish": {
+    "first_field": "driver",
+    "c_return_code": 4,
+    "c_return_source": "vendor/osqp/src/polish.c:365 returns the linear-system initialization error; vendor/osqp/src/osqp_api.c:983 and 1037 propagate it from osqp_solve.",
+    "cause": "The C driver exits with status 1 and prints \"Solver run failed.\", so it writes no output. An isolated C driver with one added print reports osqp_solve return code 4 for this pair. Rust stops in the polish step with \"Polish linear system returned C code 4\" after a factorization with 198 positive pivots and C code -2. The same data solves with polishing off in the defaults and tolerances variants, and both programs agree bit for bit there. The 395 generated cases never reach this error path."
+  }
+}

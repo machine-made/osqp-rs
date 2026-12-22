@@ -1,0 +1,1193 @@
+{
+  "cases": 336,
+  "flags": "-O0 -ffp-contract=off --coverage",
+  "routines": {
+    "csc_is_eq": {
+      "calls": 336,
+      "lines": 11,
+      "lines_reached": 11,
+      "branches": 14,
+      "branches_reached": 14,
+      "branch_counts": [
+        {
+          "line": 12,
+          "counts": [
+            81,
+            255
+          ]
+        },
+        {
+          "line": 16,
+          "counts": [
+            4556,
+            208
+          ]
+        },
+        {
+          "line": 19,
+          "counts": [
+            3,
+            4553
+          ]
+        },
+        {
+          "line": 23,
+          "counts": [
+            28750,
+            4509
+          ]
+        },
+        {
+          "line": 24,
+          "counts": [
+            28747,
+            3,
+            41,
+            28706
+          ]
+        },
+        {
+          "line": 25,
+          "counts": [
+            41,
+            28706
+          ]
+        }
+      ]
+    },
+    "csc_malloc": {
+      "calls": 7327,
+      "lines": 2,
+      "lines_reached": 2,
+      "branches": 0,
+      "branches_reached": 0,
+      "branch_counts": []
+    },
+    "csc_calloc": {
+      "calls": 336,
+      "lines": 2,
+      "lines_reached": 2,
+      "branches": 0,
+      "branches_reached": 0,
+      "branch_counts": []
+    },
+    "prea_int_vec_copy": {
+      "calls": 1344,
+      "lines": 3,
+      "lines_reached": 3,
+      "branches": 2,
+      "branches_reached": 2,
+      "branch_counts": [
+        {
+          "line": 50,
+          "counts": [
+            224180,
+            1344
+          ]
+        }
+      ]
+    },
+    "prea_vec_copy": {
+      "calls": 672,
+      "lines": 3,
+      "lines_reached": 3,
+      "branches": 2,
+      "branches_reached": 2,
+      "branch_counts": [
+        {
+          "line": 55,
+          "counts": [
+            204236,
+            672
+          ]
+        }
+      ]
+    },
+    "float_vec_set_scalar": {
+      "calls": 336,
+      "lines": 3,
+      "lines_reached": 3,
+      "branches": 2,
+      "branches_reached": 2,
+      "branch_counts": [
+        {
+          "line": 60,
+          "counts": [
+            9636,
+            336
+          ]
+        }
+      ]
+    },
+    "int_vec_set_scalar": {
+      "calls": 141,
+      "lines": 3,
+      "lines_reached": 3,
+      "branches": 2,
+      "branches_reached": 2,
+      "branch_counts": [
+        {
+          "line": 65,
+          "counts": [
+            3493,
+            141
+          ]
+        }
+      ]
+    },
+    "csc_cumsum": {
+      "calls": 672,
+      "lines": 9,
+      "lines_reached": 9,
+      "branches": 6,
+      "branches_reached": 4,
+      "branch_counts": [
+        {
+          "line": 71,
+          "counts": [
+            672,
+            0,
+            0,
+            672
+          ]
+        },
+        {
+          "line": 73,
+          "counts": [
+            19272,
+            672
+          ]
+        }
+      ]
+    },
+    "csc_spalloc": {
+      "calls": 2352,
+      "lines": 14,
+      "lines_reached": 12,
+      "branches": 20,
+      "branches_reached": 10,
+      "branch_counts": [
+        {
+          "line": 110,
+          "counts": [
+            0,
+            2352
+          ]
+        },
+        {
+          "line": 115,
+          "counts": [
+            0,
+            2352
+          ]
+        },
+        {
+          "line": 116,
+          "counts": [
+            2352,
+            0
+          ]
+        },
+        {
+          "line": 117,
+          "counts": [
+            2352,
+            0
+          ]
+        },
+        {
+          "line": 118,
+          "counts": [
+            2352,
+            0
+          ]
+        },
+        {
+          "line": 119,
+          "counts": [
+            2352,
+            0,
+            2352,
+            0,
+            2352,
+            0,
+            2352,
+            0,
+            0,
+            2352
+          ]
+        }
+      ]
+    },
+    "csc_spfree": {
+      "calls": 2439,
+      "lines": 7,
+      "lines_reached": 7,
+      "branches": 8,
+      "branches_reached": 5,
+      "branch_counts": [
+        {
+          "line": 126,
+          "counts": [
+            2352,
+            87
+          ]
+        },
+        {
+          "line": 127,
+          "counts": [
+            2352,
+            0
+          ]
+        },
+        {
+          "line": 128,
+          "counts": [
+            2352,
+            0
+          ]
+        },
+        {
+          "line": 129,
+          "counts": [
+            2352,
+            0
+          ]
+        }
+      ]
+    },
+    "csc_submatrix_byrows": {
+      "calls": 336,
+      "lines": 35,
+      "lines_reached": 33,
+      "branches": 20,
+      "branches_reached": 18,
+      "branch_counts": [
+        {
+          "line": 153,
+          "counts": [
+            0,
+            336
+          ]
+        },
+        {
+          "line": 159,
+          "counts": [
+            4885,
+            336
+          ]
+        },
+        {
+          "line": 160,
+          "counts": [
+            2886,
+            1999
+          ]
+        },
+        {
+          "line": 164,
+          "counts": [
+            16715,
+            336
+          ]
+        },
+        {
+          "line": 165,
+          "counts": [
+            11933,
+            4782
+          ]
+        },
+        {
+          "line": 170,
+          "counts": [
+            0,
+            336
+          ]
+        },
+        {
+          "line": 177,
+          "counts": [
+            141,
+            195
+          ]
+        },
+        {
+          "line": 187,
+          "counts": [
+            6284,
+            195
+          ]
+        },
+        {
+          "line": 189,
+          "counts": [
+            14808,
+            6284
+          ]
+        },
+        {
+          "line": 191,
+          "counts": [
+            11933,
+            2875
+          ]
+        }
+      ]
+    },
+    "triplet_to_csc": {
+      "calls": 0,
+      "lines": 21,
+      "lines_reached": 0,
+      "branches": 12,
+      "branches_reached": 0,
+      "branch_counts": [
+        {
+          "line": 226,
+          "counts": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "line": 232,
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "line": 235,
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "line": 238,
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "line": 241,
+          "counts": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "triplet_to_csr": {
+      "calls": 0,
+      "lines": 21,
+      "lines_reached": 0,
+      "branches": 12,
+      "branches_reached": 0,
+      "branch_counts": [
+        {
+          "line": 267,
+          "counts": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "line": 273,
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "line": 276,
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "line": 279,
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "line": 282,
+          "counts": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "csc_extract_diag": {
+      "calls": 336,
+      "lines": 11,
+      "lines_reached": 11,
+      "branches": 6,
+      "branches_reached": 6,
+      "branch_counts": [
+        {
+          "line": 302,
+          "counts": [
+            9636,
+            336
+          ]
+        },
+        {
+          "line": 303,
+          "counts": [
+            102118,
+            9636
+          ]
+        },
+        {
+          "line": 304,
+          "counts": [
+            4459,
+            97659
+          ]
+        }
+      ]
+    },
+    "csc_pinv": {
+      "calls": 336,
+      "lines": 6,
+      "lines_reached": 6,
+      "branches": 6,
+      "branches_reached": 5,
+      "branch_counts": [
+        {
+          "line": 316,
+          "counts": [
+            65,
+            271
+          ]
+        },
+        {
+          "line": 320,
+          "counts": [
+            0,
+            271
+          ]
+        },
+        {
+          "line": 322,
+          "counts": [
+            7680,
+            271
+          ]
+        }
+      ]
+    },
+    "csc_symperm": {
+      "calls": 336,
+      "lines": 30,
+      "lines_reached": 30,
+      "branches": 36,
+      "branches_reached": 30,
+      "branch_counts": [
+        {
+          "line": 344,
+          "counts": [
+            336,
+            0,
+            336,
+            0
+          ]
+        },
+        {
+          "line": 348,
+          "counts": [
+            336,
+            0,
+            0,
+            336
+          ]
+        },
+        {
+          "line": 354,
+          "counts": [
+            9636,
+            336
+          ]
+        },
+        {
+          "line": 356,
+          "counts": [
+            7680,
+            1956
+          ]
+        },
+        {
+          "line": 358,
+          "counts": [
+            102121,
+            9636
+          ]
+        },
+        {
+          "line": 361,
+          "counts": [
+            3,
+            102118
+          ]
+        },
+        {
+          "line": 362,
+          "counts": [
+            82439,
+            19679
+          ]
+        },
+        {
+          "line": 363,
+          "counts": [
+            44735,
+            57383
+          ]
+        },
+        {
+          "line": 368,
+          "counts": [
+            9636,
+            336
+          ]
+        },
+        {
+          "line": 369,
+          "counts": [
+            7680,
+            1956
+          ]
+        },
+        {
+          "line": 371,
+          "counts": [
+            102121,
+            9636
+          ]
+        },
+        {
+          "line": 374,
+          "counts": [
+            3,
+            102118
+          ]
+        },
+        {
+          "line": 376,
+          "counts": [
+            82439,
+            19679
+          ]
+        },
+        {
+          "line": 378,
+          "counts": [
+            44735,
+            57383
+          ]
+        },
+        {
+          "line": 380,
+          "counts": [
+            102118,
+            0
+          ]
+        },
+        {
+          "line": 382,
+          "counts": [
+            102118,
+            0
+          ]
+        }
+      ]
+    },
+    "csc_copy": {
+      "calls": 672,
+      "lines": 7,
+      "lines_reached": 7,
+      "branches": 2,
+      "branches_reached": 1,
+      "branch_counts": [
+        {
+          "line": 393,
+          "counts": [
+            0,
+            672
+          ]
+        }
+      ]
+    },
+    "csc_to_dns": {
+      "calls": 336,
+      "lines": 10,
+      "lines_reached": 10,
+      "branches": 6,
+      "branches_reached": 5,
+      "branch_counts": [
+        {
+          "line": 418,
+          "counts": [
+            0,
+            336
+          ]
+        },
+        {
+          "line": 421,
+          "counts": [
+            16715,
+            336
+          ]
+        },
+        {
+          "line": 427,
+          "counts": [
+            6204,
+            16715
+          ]
+        }
+      ]
+    },
+    "csc_done": {
+      "calls": 672,
+      "lines": 6,
+      "lines_reached": 6,
+      "branches": 2,
+      "branches_reached": 2,
+      "branch_counts": [
+        {
+          "line": 443,
+          "counts": [
+            585,
+            87
+          ]
+        }
+      ]
+    },
+    "triu_to_csc": {
+      "calls": 0,
+      "lines": 25,
+      "lines_reached": 0,
+      "branches": 10,
+      "branches_reached": 0,
+      "branch_counts": [
+        {
+          "line": 539,
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "line": 547,
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "line": 552,
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "line": 553,
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "line": 562,
+          "counts": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "vstack": {
+      "calls": 0,
+      "lines": 29,
+      "lines_reached": 0,
+      "branches": 12,
+      "branches_reached": 0,
+      "branch_counts": [
+        {
+          "line": 588,
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "line": 598,
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "line": 603,
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "line": 604,
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "line": 612,
+          "counts": [
+            0,
+            0
+          ]
+        },
+        {
+          "line": 613,
+          "counts": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "_kkt_shifts_param1": {
+      "calls": 336,
+      "lines": 4,
+      "lines_reached": 4,
+      "branches": 2,
+      "branches_reached": 2,
+      "branch_counts": [
+        {
+          "line": 14,
+          "counts": [
+            9636,
+            336
+          ]
+        }
+      ]
+    },
+    "_kkt_shifts_param2": {
+      "calls": 336,
+      "lines": 6,
+      "lines_reached": 6,
+      "branches": 6,
+      "branches_reached": 6,
+      "branch_counts": [
+        {
+          "line": 32,
+          "counts": [
+            162,
+            174
+          ]
+        },
+        {
+          "line": 33,
+          "counts": [
+            2431,
+            162
+          ]
+        },
+        {
+          "line": 35,
+          "counts": [
+            2454,
+            174
+          ]
+        }
+      ]
+    },
+    "_kkt_colcount_diag": {
+      "calls": 336,
+      "lines": 4,
+      "lines_reached": 4,
+      "branches": 2,
+      "branches_reached": 2,
+      "branch_counts": [
+        {
+          "line": 52,
+          "counts": [
+            4885,
+            336
+          ]
+        }
+      ]
+    },
+    "_kkt_colcount_missing_diag": {
+      "calls": 336,
+      "lines": 5,
+      "lines_reached": 5,
+      "branches": 6,
+      "branches_reached": 6,
+      "branch_counts": [
+        {
+          "line": 66,
+          "counts": [
+            9636,
+            336
+          ]
+        },
+        {
+          "line": 68,
+          "counts": [
+            7100,
+            2536,
+            2641,
+            4459
+          ]
+        }
+      ]
+    },
+    "_kkt_colcount_block": {
+      "calls": 672,
+      "lines": 8,
+      "lines_reached": 8,
+      "branches": 6,
+      "branches_reached": 6,
+      "branch_counts": [
+        {
+          "line": 83,
+          "counts": [
+            336,
+            336
+          ]
+        },
+        {
+          "line": 85,
+          "counts": [
+            16715,
+            336
+          ]
+        },
+        {
+          "line": 91,
+          "counts": [
+            9636,
+            336
+          ]
+        }
+      ]
+    },
+    "_kkt_fill_block": {
+      "calls": 672,
+      "lines": 13,
+      "lines_reached": 13,
+      "branches": 8,
+      "branches_reached": 7,
+      "branch_counts": [
+        {
+          "line": 109,
+          "counts": [
+            19272,
+            672
+          ]
+        },
+        {
+          "line": 110,
+          "counts": [
+            118833,
+            19272
+          ]
+        },
+        {
+          "line": 111,
+          "counts": [
+            16715,
+            102118
+          ]
+        },
+        {
+          "line": 123,
+          "counts": [
+            118833,
+            0
+          ]
+        }
+      ]
+    },
+    "_kkt_fill_diag_zeros": {
+      "calls": 336,
+      "lines": 9,
+      "lines_reached": 9,
+      "branches": 4,
+      "branches_reached": 3,
+      "branch_counts": [
+        {
+          "line": 139,
+          "counts": [
+            4885,
+            336
+          ]
+        },
+        {
+          "line": 145,
+          "counts": [
+            4885,
+            0
+          ]
+        }
+      ]
+    },
+    "_kkt_fill_missing_diag_zeros": {
+      "calls": 336,
+      "lines": 9,
+      "lines_reached": 9,
+      "branches": 6,
+      "branches_reached": 6,
+      "branch_counts": [
+        {
+          "line": 158,
+          "counts": [
+            9636,
+            336
+          ]
+        },
+        {
+          "line": 161,
+          "counts": [
+            7100,
+            2536
+          ]
+        },
+        {
+          "line": 162,
+          "counts": [
+            2641,
+            4459
+          ]
+        }
+      ]
+    },
+    "_kkt_colcount_to_colptr": {
+      "calls": 336,
+      "lines": 7,
+      "lines_reached": 7,
+      "branches": 2,
+      "branches_reached": 2,
+      "branch_counts": [
+        {
+          "line": 178,
+          "counts": [
+            14857,
+            336
+          ]
+        }
+      ]
+    },
+    "_kkt_backshift_colptrs": {
+      "calls": 336,
+      "lines": 5,
+      "lines_reached": 5,
+      "branches": 2,
+      "branches_reached": 2,
+      "branch_counts": [
+        {
+          "line": 189,
+          "counts": [
+            14521,
+            336
+          ]
+        }
+      ]
+    },
+    "_count_diagonal_entries": {
+      "calls": 336,
+      "lines": 6,
+      "lines_reached": 6,
+      "branches": 6,
+      "branches_reached": 6,
+      "branch_counts": [
+        {
+          "line": 202,
+          "counts": [
+            9636,
+            336
+          ]
+        },
+        {
+          "line": 205,
+          "counts": [
+            7100,
+            2536,
+            4459,
+            2641
+          ]
+        }
+      ]
+    },
+    "_kkt_assemble_csr": {
+      "calls": 0,
+      "lines": 15,
+      "lines_reached": 0,
+      "branches": 2,
+      "branches_reached": 0,
+      "branch_counts": [
+        {
+          "line": 229,
+          "counts": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "_kkt_assemble_csc": {
+      "calls": 336,
+      "lines": 15,
+      "lines_reached": 15,
+      "branches": 2,
+      "branches_reached": 2,
+      "branch_counts": [
+        {
+          "line": 267,
+          "counts": [
+            14857,
+            336
+          ]
+        }
+      ]
+    },
+    "form_KKT": {
+      "calls": 336,
+      "lines": 17,
+      "lines_reached": 16,
+      "branches": 4,
+      "branches_reached": 2,
+      "branch_counts": [
+        {
+          "line": 326,
+          "counts": [
+            0,
+            336
+          ]
+        },
+        {
+          "line": 328,
+          "counts": [
+            336,
+            0
+          ]
+        }
+      ]
+    },
+    "update_KKT_P": {
+      "calls": 336,
+      "lines": 12,
+      "lines_reached": 12,
+      "branches": 10,
+      "branches_reached": 10,
+      "branch_counts": [
+        {
+          "line": 358,
+          "counts": [
+            108,
+            228
+          ]
+        },
+        {
+          "line": 365,
+          "counts": [
+            52827,
+            228
+          ]
+        },
+        {
+          "line": 366,
+          "counts": [
+            49365,
+            3462
+          ]
+        },
+        {
+          "line": 373,
+          "counts": [
+            51416,
+            1411,
+            2542,
+            48874
+          ]
+        }
+      ]
+    },
+    "update_KKT_A": {
+      "calls": 336,
+      "lines": 8,
+      "lines_reached": 8,
+      "branches": 6,
+      "branches_reached": 6,
+      "branch_counts": [
+        {
+          "line": 388,
+          "counts": [
+            107,
+            229
+          ]
+        },
+        {
+          "line": 395,
+          "counts": [
+            9385,
+            229
+          ]
+        },
+        {
+          "line": 396,
+          "counts": [
+            7398,
+            1987
+          ]
+        }
+      ]
+    },
+    "update_KKT_param2": {
+      "calls": 336,
+      "lines": 7,
+      "lines_reached": 7,
+      "branches": 6,
+      "branches_reached": 6,
+      "branch_counts": [
+        {
+          "line": 412,
+          "counts": [
+            162,
+            174
+          ]
+        },
+        {
+          "line": 413,
+          "counts": [
+            2431,
+            162
+          ]
+        },
+        {
+          "line": 418,
+          "counts": [
+            2454,
+            174
+          ]
+        }
+      ]
+    }
+  },
+  "manifest_sha256": "de03a124d085cf159ba5bab83f6b640284c28ea190478e3c7b8bc7cdb24ad625",
+  "note": "A separate build, never used for goldens. Unreached paths are listed in README.md and ROUTINES.json."
+}

@@ -1,0 +1,258 @@
+{
+  "source_sha256": "ecbc2e131ac5b76b8afe5e5ea244bb966b1bedc10ae12b087d39ce3a982844a7",
+  "manifest_sha256": "d13a72ba94bc6380e9a425bba342fc644cde0778c76de2a25708efebcc03abb3",
+  "compiler": "13.3.0",
+  "flags": "-O0 -ffp-contract=off --coverage",
+  "cases": 348,
+  "routines": {
+    "QDLDL_etree": {
+      "lines": 30,
+      "lines_reached": 28,
+      "branches": 18,
+      "branches_reached": 17,
+      "branch_counts": [
+        {
+          "line": 40,
+          "counts": [
+            11402,
+            347
+          ]
+        },
+        {
+          "line": 48,
+          "counts": [
+            1,
+            11401
+          ]
+        },
+        {
+          "line": 53,
+          "counts": [
+            11400,
+            346
+          ]
+        },
+        {
+          "line": 56,
+          "counts": [
+            164995,
+            11399
+          ]
+        },
+        {
+          "line": 60,
+          "counts": [
+            1,
+            164994
+          ]
+        },
+        {
+          "line": 64,
+          "counts": [
+            467278,
+            164994
+          ]
+        },
+        {
+          "line": 65,
+          "counts": [
+            8842,
+            458436
+          ]
+        },
+        {
+          "line": 81,
+          "counts": [
+            11399,
+            346
+          ]
+        },
+        {
+          "line": 82,
+          "counts": [
+            0,
+            11399
+          ]
+        }
+      ]
+    },
+    "QDLDL_factor": {
+      "lines": 72,
+      "lines_reached": 72,
+      "branches": 30,
+      "branches_reached": 29,
+      "branch_counts": [
+        {
+          "line": 126,
+          "counts": [
+            11399,
+            304
+          ]
+        },
+        {
+          "line": 142,
+          "counts": [
+            2,
+            302
+          ]
+        },
+        {
+          "line": 146,
+          "counts": [
+            301,
+            1
+          ]
+        },
+        {
+          "line": 153,
+          "counts": [
+            11095,
+            301
+          ]
+        },
+        {
+          "line": 168,
+          "counts": [
+            164688,
+            11095
+          ]
+        },
+        {
+          "line": 175,
+          "counts": [
+            11094,
+            153594
+          ]
+        },
+        {
+          "line": 187,
+          "counts": [
+            10482,
+            143112
+          ]
+        },
+        {
+          "line": 195,
+          "counts": [
+            467278,
+            0,
+            458436,
+            8842
+          ]
+        },
+        {
+          "line": 196,
+          "counts": [
+            1640,
+            456796
+          ]
+        },
+        {
+          "line": 208,
+          "counts": [
+            467278,
+            10482
+          ]
+        },
+        {
+          "line": 215,
+          "counts": [
+            467278,
+            11095
+          ]
+        },
+        {
+          "line": 224,
+          "counts": [
+            27548787,
+            467278
+          ]
+        },
+        {
+          "line": 248,
+          "counts": [
+            1,
+            11094
+          ]
+        },
+        {
+          "line": 252,
+          "counts": [
+            10284,
+            810
+          ]
+        }
+      ]
+    },
+    "QDLDL_Lsolve": {
+      "lines": 8,
+      "lines_reached": 8,
+      "branches": 4,
+      "branches_reached": 4,
+      "branch_counts": [
+        {
+          "line": 270,
+          "counts": [
+            68370,
+            2058
+          ]
+        },
+        {
+          "line": 273,
+          "counts": [
+            2803662,
+            68370
+          ]
+        }
+      ]
+    },
+    "QDLDL_Ltsolve": {
+      "lines": 9,
+      "lines_reached": 9,
+      "branches": 4,
+      "branches_reached": 4,
+      "branch_counts": [
+        {
+          "line": 285,
+          "counts": [
+            68370,
+            2058
+          ]
+        },
+        {
+          "line": 288,
+          "counts": [
+            2803662,
+            68370
+          ]
+        }
+      ]
+    },
+    "QDLDL_solve": {
+      "lines": 7,
+      "lines_reached": 7,
+      "branches": 2,
+      "branches_reached": 2,
+      "branch_counts": [
+        {
+          "line": 302,
+          "counts": [
+            34185,
+            1029
+          ]
+        }
+      ]
+    }
+  },
+  "gaps": [
+    {
+      "line": 82,
+      "reason": "The -2 count-overflow exit needs more storage than this corpus can hold. Lines 83 and 84 are not reached."
+    },
+    {
+      "line": 195,
+      "reason": "A valid off-diagonal input edge makes the parent path reach the current column or an ancestor first. It stops at nextIdx >= k before it can test a -1 root."
+    }
+  ],
+  "note": "A separate build, never used for golden outputs. Coverage is not proof of all values."
+}

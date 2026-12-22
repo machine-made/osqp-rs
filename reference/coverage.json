@@ -1,0 +1,110 @@
+{
+  "adaptive_rho": {
+    "cases_with_updates": 55,
+    "total_updates": 57
+  },
+  "build": "O2",
+  "cases": 395,
+  "cases_per_call": {
+    "cold_start": 6,
+    "update_data_mat": 11,
+    "update_data_vec": 18,
+    "update_rho": 6,
+    "update_settings": 7,
+    "warm_start": 13
+  },
+  "gcov": {
+    "branches_executed": 1451,
+    "branches_total": 2293,
+    "explained_unreachable": 75,
+    "functions": 255,
+    "functions_hit": 180,
+    "lines_executed": 2801,
+    "lines_total": 3799,
+    "unexplained": 0
+  },
+  "infeasibility_certificates": {
+    "dual": 19,
+    "primal": 68
+  },
+  "iteration_limit_exit": 15,
+  "missed_groups": [
+    {
+      "group": "status 8: run time limit reached",
+      "reason": "Timing is off to keep output bytes fixed. A wall clock exit is not part of this build."
+    },
+    {
+      "group": "status 10: interrupted",
+      "reason": "Interrupts are off. An external signal cannot give a fixed iteration count."
+    },
+    {
+      "group": "status 11: unsolved",
+      "reason": "The driver always calls solve. This status is set before a solve."
+    },
+    {
+      "group": "polish linear system error (-2)",
+      "reason": "Valid convex data use a regularized direct factorization. No simple case causes this error."
+    }
+  ],
+  "polish": {
+    "failure": 2,
+    "linear_system_error": 0,
+    "no_active_set": 4,
+    "not_performed": 393,
+    "success": 20
+  },
+  "setup_errors": {
+    "1": 1,
+    "2": 31,
+    "4": 1
+  },
+  "solves": 419,
+  "statuses": {
+    "1": {
+      "cases": 315,
+      "name": "solved"
+    },
+    "10": {
+      "cases": 0,
+      "name": "interrupted"
+    },
+    "11": {
+      "cases": 0,
+      "name": "unsolved"
+    },
+    "2": {
+      "cases": 1,
+      "name": "solved inaccurate"
+    },
+    "3": {
+      "cases": 67,
+      "name": "primal infeasible"
+    },
+    "4": {
+      "cases": 1,
+      "name": "primal infeasible inaccurate"
+    },
+    "5": {
+      "cases": 18,
+      "name": "dual infeasible"
+    },
+    "6": {
+      "cases": 1,
+      "name": "dual infeasible inaccurate"
+    },
+    "7": {
+      "cases": 15,
+      "name": "maximum iterations reached"
+    },
+    "8": {
+      "cases": 0,
+      "name": "run time limit reached"
+    },
+    "9": {
+      "cases": 1,
+      "name": "problem non convex"
+    }
+  },
+  "update_errors": 10,
+  "warm_start_from_solution": 13
+}

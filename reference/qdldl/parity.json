@@ -1,0 +1,64 @@
+{
+  "results": {
+    "cases": 348,
+    "failures": 0,
+    "routines": {
+      "QDLDL_Lsolve": {
+        "builds": 2,
+        "cases": 342,
+        "failures": 0,
+        "max_absolute_error": 0,
+        "max_relative_error": 0,
+        "max_ulp": 0,
+        "rejected_patterns": 2,
+        "values": 68364
+      },
+      "QDLDL_Ltsolve": {
+        "builds": 2,
+        "cases": 342,
+        "failures": 0,
+        "max_absolute_error": 0,
+        "max_relative_error": 0,
+        "max_ulp": 0,
+        "rejected_patterns": 2,
+        "values": 68364
+      },
+      "QDLDL_etree": {
+        "builds": 2,
+        "cases": 346,
+        "failures": 0,
+        "max_absolute_error": 0,
+        "max_relative_error": 0,
+        "max_ulp": 0,
+        "rejected_patterns": 2,
+        "values": 46292
+      },
+      "QDLDL_factor": {
+        "builds": 2,
+        "cases": 303,
+        "failures": 0,
+        "max_absolute_error": 0,
+        "max_relative_error": 0,
+        "max_ulp": 0,
+        "rejected_patterns": 2,
+        "values": 1938712
+      },
+      "QDLDL_solve": {
+        "builds": 2,
+        "cases": 342,
+        "failures": 0,
+        "max_absolute_error": 0,
+        "max_relative_error": 0,
+        "max_ulp": 0,
+        "rejected_patterns": 2,
+        "values": 68364
+      }
+    },
+    "rule": "NaNs compare as a class; every other value and integer is exact. Two duplicate patterns are rejected before numerical calls."
+  },
+  "inputs_sha256": {
+    "MANIFEST.sha256": "d13a72ba94bc6380e9a425bba342fc644cde0778c76de2a25708efebcc03abb3",
+    "spread.json": "9eb36b7953547d24f8b969267d4c2c0eda6a5f6f471c1d57d45a0baf1a511378",
+    "../tolerances.json": "0a5192be44896c290bc94a18f4335fd7517be2be19eaba839fde9169db713e81"
+  }
+}

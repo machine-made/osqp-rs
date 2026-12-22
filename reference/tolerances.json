@@ -1,0 +1,1608 @@
+{
+  "policy": "A tolerance changes only with a new measurement. No Rust solver parity is proven here.",
+  "fields": {
+    "calls": {
+      "kind": "exact",
+      "value": 0,
+      "reason": "Integers, text, nulls, field sets, and array counts match exactly."
+    },
+    "calls[].call": {
+      "kind": "exact",
+      "value": 0,
+      "reason": "Integers, text, nulls, field sets, and array counts match exactly."
+    },
+    "calls[].error": {
+      "kind": "exact",
+      "value": 0,
+      "reason": "Integers, text, nulls, field sets, and array counts match exactly."
+    },
+    "calls[].return_code": {
+      "kind": "exact",
+      "value": 0,
+      "reason": "Integers, text, nulls, field sets, and array counts match exactly."
+    },
+    "dual_inf_cert": {
+      "kind": "ulp",
+      "value": 0,
+      "reason": "reference/spread.json: zero spread between -O0 and -O2; bit-equal, same operations in the same order; nulls and nonfinite strings match exactly."
+    },
+    "dual_res": {
+      "kind": "ulp",
+      "value": 0,
+      "reason": "reference/spread.json: zero spread between -O0 and -O2; bit-equal, same operations in the same order; nulls and nonfinite strings match exactly."
+    },
+    "error": {
+      "kind": "exact",
+      "value": 0,
+      "reason": "Integers, text, nulls, field sets, and array counts match exactly."
+    },
+    "first": {
+      "kind": "exact",
+      "value": 0,
+      "reason": "Integers, text, nulls, field sets, and array counts match exactly."
+    },
+    "first.dual_inf_cert": {
+      "kind": "ulp",
+      "value": 0,
+      "reason": "reference/spread.json: zero spread between -O0 and -O2; bit-equal, same operations in the same order; nulls and nonfinite strings match exactly."
+    },
+    "first.dual_res": {
+      "kind": "ulp",
+      "value": 0,
+      "reason": "reference/spread.json: zero spread between -O0 and -O2; bit-equal, same operations in the same order; nulls and nonfinite strings match exactly."
+    },
+    "first.iter": {
+      "kind": "exact",
+      "value": 0,
+      "reason": "Integers, text, nulls, field sets, and array counts match exactly."
+    },
+    "first.obj_val": {
+      "kind": "ulp",
+      "value": 0,
+      "reason": "reference/spread.json: zero spread between -O0 and -O2; bit-equal, same operations in the same order; nulls and nonfinite strings match exactly."
+    },
+    "first.prim_inf_cert": {
+      "kind": "ulp",
+      "value": 0,
+      "reason": "reference/spread.json: zero spread between -O0 and -O2; bit-equal, same operations in the same order; nulls and nonfinite strings match exactly."
+    },
+    "first.prim_res": {
+      "kind": "ulp",
+      "value": 0,
+      "reason": "reference/spread.json: zero spread between -O0 and -O2; bit-equal, same operations in the same order; nulls and nonfinite strings match exactly."
+    },
+    "first.rho_estimate": {
+      "kind": "ulp",
+      "value": 0,
+      "reason": "reference/spread.json: zero spread between -O0 and -O2; bit-equal, same operations in the same order; nulls and nonfinite strings match exactly."
+    },
+    "first.rho_updates": {
+      "kind": "exact",
+      "value": 0,
+      "reason": "Integers, text, nulls, field sets, and array counts match exactly."
+    },
+    "first.status": {
+      "kind": "exact",
+      "value": 0,
+      "reason": "Integers, text, nulls, field sets, and array counts match exactly."
+    },
+    "first.status_polish": {
+      "kind": "exact",
+      "value": 0,
+      "reason": "Integers, text, nulls, field sets, and array counts match exactly."
+    },
+    "first.status_val": {
+      "kind": "exact",
+      "value": 0,
+      "reason": "Integers, text, nulls, field sets, and array counts match exactly."
+    },
+    "first.warm_start_previous": {
+      "kind": "exact",
+      "value": 0,
+      "reason": "Integers, text, nulls, field sets, and array counts match exactly."
+    },
+    "first.warm_start_status": {
+      "kind": "exact",
+      "value": 0,
+      "reason": "Integers, text, nulls, field sets, and array counts match exactly."
+    },
+    "first.x": {
+      "kind": "ulp",
+      "value": 0,
+      "reason": "reference/spread.json: zero spread between -O0 and -O2; bit-equal, same operations in the same order; nulls and nonfinite strings match exactly."
+    },
+    "first.y": {
+      "kind": "ulp",
+      "value": 0,
+      "reason": "reference/spread.json: zero spread between -O0 and -O2; bit-equal, same operations in the same order; nulls and nonfinite strings match exactly."
+    },
+    "iter": {
+      "kind": "exact",
+      "value": 0,
+      "reason": "Integers, text, nulls, field sets, and array counts match exactly."
+    },
+    "obj_val": {
+      "kind": "ulp",
+      "value": 0,
+      "reason": "reference/spread.json: zero spread between -O0 and -O2; bit-equal, same operations in the same order; nulls and nonfinite strings match exactly."
+    },
+    "prim_inf_cert": {
+      "kind": "ulp",
+      "value": 0,
+      "reason": "reference/spread.json: zero spread between -O0 and -O2; bit-equal, same operations in the same order; nulls and nonfinite strings match exactly."
+    },
+    "prim_res": {
+      "kind": "ulp",
+      "value": 0,
+      "reason": "reference/spread.json: zero spread between -O0 and -O2; bit-equal, same operations in the same order; nulls and nonfinite strings match exactly."
+    },
+    "rho_estimate": {
+      "kind": "ulp",
+      "value": 0,
+      "reason": "reference/spread.json: zero spread between -O0 and -O2; bit-equal, same operations in the same order; nulls and nonfinite strings match exactly."
+    },
+    "rho_updates": {
+      "kind": "exact",
+      "value": 0,
+      "reason": "Integers, text, nulls, field sets, and array counts match exactly."
+    },
+    "second": {
+      "kind": "exact",
+      "value": 0,
+      "reason": "Integers, text, nulls, field sets, and array counts match exactly."
+    },
+    "second.dual_inf_cert": {
+      "kind": "ulp",
+      "value": 0,
+      "reason": "reference/spread.json: zero spread between -O0 and -O2; bit-equal, same operations in the same order; nulls and nonfinite strings match exactly."
+    },
+    "second.dual_res": {
+      "kind": "ulp",
+      "value": 0,
+      "reason": "reference/spread.json: zero spread between -O0 and -O2; bit-equal, same operations in the same order; nulls and nonfinite strings match exactly."
+    },
+    "second.iter": {
+      "kind": "exact",
+      "value": 0,
+      "reason": "Integers, text, nulls, field sets, and array counts match exactly."
+    },
+    "second.obj_val": {
+      "kind": "ulp",
+      "value": 0,
+      "reason": "reference/spread.json: zero spread between -O0 and -O2; bit-equal, same operations in the same order; nulls and nonfinite strings match exactly."
+    },
+    "second.prim_inf_cert": {
+      "kind": "ulp",
+      "value": 0,
+      "reason": "reference/spread.json: zero spread between -O0 and -O2; bit-equal, same operations in the same order; nulls and nonfinite strings match exactly."
+    },
+    "second.prim_res": {
+      "kind": "ulp",
+      "value": 0,
+      "reason": "reference/spread.json: zero spread between -O0 and -O2; bit-equal, same operations in the same order; nulls and nonfinite strings match exactly."
+    },
+    "second.rho_estimate": {
+      "kind": "ulp",
+      "value": 0,
+      "reason": "reference/spread.json: zero spread between -O0 and -O2; bit-equal, same operations in the same order; nulls and nonfinite strings match exactly."
+    },
+    "second.rho_updates": {
+      "kind": "exact",
+      "value": 0,
+      "reason": "Integers, text, nulls, field sets, and array counts match exactly."
+    },
+    "second.status": {
+      "kind": "exact",
+      "value": 0,
+      "reason": "Integers, text, nulls, field sets, and array counts match exactly."
+    },
+    "second.status_polish": {
+      "kind": "exact",
+      "value": 0,
+      "reason": "Integers, text, nulls, field sets, and array counts match exactly."
+    },
+    "second.status_val": {
+      "kind": "exact",
+      "value": 0,
+      "reason": "Integers, text, nulls, field sets, and array counts match exactly."
+    },
+    "second.warm_start_previous": {
+      "kind": "exact",
+      "value": 0,
+      "reason": "Integers, text, nulls, field sets, and array counts match exactly."
+    },
+    "second.warm_start_status": {
+      "kind": "exact",
+      "value": 0,
+      "reason": "Integers, text, nulls, field sets, and array counts match exactly."
+    },
+    "second.x": {
+      "kind": "ulp",
+      "value": 0,
+      "reason": "reference/spread.json: zero spread between -O0 and -O2; bit-equal, same operations in the same order; nulls and nonfinite strings match exactly."
+    },
+    "second.y": {
+      "kind": "ulp",
+      "value": 0,
+      "reason": "reference/spread.json: zero spread between -O0 and -O2; bit-equal, same operations in the same order; nulls and nonfinite strings match exactly."
+    },
+    "setup_error": {
+      "kind": "exact",
+      "value": 0,
+      "reason": "Integers, text, nulls, field sets, and array counts match exactly."
+    },
+    "status": {
+      "kind": "exact",
+      "value": 0,
+      "reason": "Integers, text, nulls, field sets, and array counts match exactly."
+    },
+    "status_polish": {
+      "kind": "exact",
+      "value": 0,
+      "reason": "Integers, text, nulls, field sets, and array counts match exactly."
+    },
+    "status_val": {
+      "kind": "exact",
+      "value": 0,
+      "reason": "Integers, text, nulls, field sets, and array counts match exactly."
+    },
+    "warm_start_previous": {
+      "kind": "exact",
+      "value": 0,
+      "reason": "Integers, text, nulls, field sets, and array counts match exactly."
+    },
+    "warm_start_status": {
+      "kind": "exact",
+      "value": 0,
+      "reason": "Integers, text, nulls, field sets, and array counts match exactly."
+    },
+    "x": {
+      "kind": "ulp",
+      "value": 0,
+      "reason": "reference/spread.json: zero spread between -O0 and -O2; bit-equal, same operations in the same order; nulls and nonfinite strings match exactly."
+    },
+    "y": {
+      "kind": "ulp",
+      "value": 0,
+      "reason": "reference/spread.json: zero spread between -O0 and -O2; bit-equal, same operations in the same order; nulls and nonfinite strings match exactly."
+    }
+  },
+  "kernels": {
+    "csc_Atxpy": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "csc_Axpy": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "csc_Axpy_sym_triu": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "csc_col_norm_inf": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "csc_lmult_diag": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "csc_rmult_diag": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "csc_row_norm_inf": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "csc_scale": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "csc_update_values": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "vec_set_scalar": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPMatrix_Atxpy": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPMatrix_Axpy": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPMatrix_col_norm_inf": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPMatrix_lmult_diag": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPMatrix_mult_scalar": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPMatrix_rmult_diag": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPMatrix_row_norm_inf": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPMatrix_submatrix_byrows": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPMatrix_update_values": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPVectorf_add_scaled": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPVectorf_add_scaled3": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPVectorf_all_leq": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPVectorf_copy": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPVectorf_dot_prod": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPVectorf_dot_prod_signed": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPVectorf_ew_bound_vec": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPVectorf_ew_bounds_type": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPVectorf_ew_max_vec": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPVectorf_ew_prod": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPVectorf_ew_reciprocal": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPVectorf_ew_sqrt": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPVectorf_from_raw": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPVectorf_in_reccone": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPVectorf_minus": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPVectorf_mult_scalar": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPVectorf_norm_1": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPVectorf_norm_inf": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPVectorf_plus": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPVectorf_project_polar_reccone": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPVectorf_round_to_zero": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPVectorf_scaled_norm_inf": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPVectorf_set_scalar": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPVectorf_set_scalar_conditional": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPVectorf_set_scalar_if_gt": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPVectorf_set_scalar_if_lt": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPVectorf_to_raw": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPVectori_from_raw": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    },
+    "OSQPVectori_to_raw": {
+      "outputs": {
+        "all": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class, as measured in reference/kernels/spread.json."
+        }
+      }
+    }
+  },
+  "qdldl": {
+    "QDLDL_etree": {
+      "outputs": {
+        "sum_lnz": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "lnz": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "etree": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        }
+      }
+    },
+    "QDLDL_factor": {
+      "outputs": {
+        "factor_code": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "lp": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "li": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "lx": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "d": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "dinv": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        }
+      }
+    },
+    "QDLDL_Lsolve": {
+      "outputs": {
+        "lsolve": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        }
+      }
+    },
+    "QDLDL_Ltsolve": {
+      "outputs": {
+        "ltsolve": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        }
+      }
+    },
+    "QDLDL_solve": {
+      "outputs": {
+        "solve": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        }
+      }
+    }
+  },
+  "kkt": {
+    "csc_is_eq": {
+      "outputs": {
+        "result": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        }
+      }
+    },
+    "csc_cumsum": {
+      "outputs": {
+        "c": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "p": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "total": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        }
+      }
+    },
+    "csc_submatrix_byrows": {
+      "outputs": {
+        "cols": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "i": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "p": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "rows": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "x": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        }
+      }
+    },
+    "csc_extract_diag": {
+      "outputs": {
+        "result": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        }
+      }
+    },
+    "csc_pinv": {
+      "outputs": {
+        "result": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        }
+      }
+    },
+    "csc_symperm": {
+      "outputs": {
+        "map": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "matrix.cols": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "matrix.i": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "matrix.p": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "matrix.rows": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "matrix.x": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        }
+      }
+    },
+    "csc_copy": {
+      "outputs": {
+        "cols": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "i": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "p": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "rows": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "x": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        }
+      }
+    },
+    "csc_to_dns": {
+      "outputs": {
+        "result": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        }
+      }
+    },
+    "csc_done": {
+      "outputs": {
+        "cols": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "i": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "p": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "result": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "rows": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "x": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        }
+      }
+    },
+    "form_KKT": {
+      "outputs": {
+        "AtoKKT": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "PtoKKT": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "matrix.cols": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "matrix.i": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "matrix.p": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "matrix.rows": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "matrix.x": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "rho_diag": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        }
+      }
+    },
+    "update_KKT_P": {
+      "outputs": {
+        "cols": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "i": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "p": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "rows": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "x": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        }
+      }
+    },
+    "update_KKT_A": {
+      "outputs": {
+        "cols": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "i": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "p": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "rows": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "x": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        }
+      }
+    },
+    "update_KKT_param2": {
+      "outputs": {
+        "cols": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "i": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "p": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "rows": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "x": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        }
+      }
+    }
+  },
+  "amd": {
+    "amd_l_order": {
+      "outputs": {
+        "status": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "p": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "info": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        }
+      }
+    },
+    "amd_l_valid": {
+      "outputs": {
+        "result": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        }
+      }
+    },
+    "amd_l_defaults": {
+      "outputs": {
+        "control": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        }
+      }
+    },
+    "amd_l_preprocess": {
+      "outputs": {
+        "rp": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "ri": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "w": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "flag": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        }
+      }
+    },
+    "amd_l_aat": {
+      "outputs": {
+        "nzaat": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "len": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "tp": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "info": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        }
+      }
+    },
+    "amd_l1": {
+      "outputs": {
+        "p": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "pinv": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "len": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "s": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "info": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        }
+      }
+    },
+    "amd_l2": {
+      "outputs": {
+        "pe": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "iw": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "len": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "nv": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "next": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "last": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "head": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "elen": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "degree": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "w": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "info": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        }
+      }
+    },
+    "amd_l_postorder": {
+      "outputs": {
+        "order": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "child": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "sibling": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "stack": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        }
+      }
+    },
+    "amd_l_post_tree": {
+      "outputs": {
+        "k": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "order": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "child": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        },
+        "stack": {
+          "kind": "exact",
+          "value": 0,
+          "nan": "class",
+          "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+        }
+      }
+    }
+  },
+  "linsys": {
+    "outputs": {
+      "return_code": {
+        "kind": "exact",
+        "value": 0,
+        "nan": "class",
+        "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+      },
+      "n": {
+        "kind": "exact",
+        "value": 0,
+        "nan": "class",
+        "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+      },
+      "m": {
+        "kind": "exact",
+        "value": 0,
+        "nan": "class",
+        "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+      },
+      "sigma": {
+        "kind": "exact",
+        "value": 0,
+        "nan": "class",
+        "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+      },
+      "rho_inv": {
+        "kind": "exact",
+        "value": 0,
+        "nan": "class",
+        "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+      },
+      "KKT": {
+        "kind": "exact",
+        "value": 0,
+        "nan": "class",
+        "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+      },
+      "PtoKKT": {
+        "kind": "exact",
+        "value": 0,
+        "nan": "class",
+        "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+      },
+      "AtoKKT": {
+        "kind": "exact",
+        "value": 0,
+        "nan": "class",
+        "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+      },
+      "rhotoKKT": {
+        "kind": "exact",
+        "value": 0,
+        "nan": "class",
+        "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+      },
+      "L": {
+        "kind": "exact",
+        "value": 0,
+        "nan": "class",
+        "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+      },
+      "D": {
+        "kind": "exact",
+        "value": 0,
+        "nan": "class",
+        "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+      },
+      "Dinv": {
+        "kind": "exact",
+        "value": 0,
+        "nan": "class",
+        "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+      },
+      "P": {
+        "kind": "exact",
+        "value": 0,
+        "nan": "class",
+        "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+      },
+      "etree": {
+        "kind": "exact",
+        "value": 0,
+        "nan": "class",
+        "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+      },
+      "Lnz": {
+        "kind": "exact",
+        "value": 0,
+        "nan": "class",
+        "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+      },
+      "rho_inv_vec": {
+        "kind": "exact",
+        "value": 0,
+        "nan": "class",
+        "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+      },
+      "solution": {
+        "kind": "exact",
+        "value": 0,
+        "nan": "class",
+        "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+      },
+      "bp": {
+        "kind": "exact",
+        "value": 0,
+        "nan": "class",
+        "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+      },
+      "sol": {
+        "kind": "exact",
+        "value": 0,
+        "nan": "class",
+        "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+      },
+      "iwork": {
+        "kind": "exact",
+        "value": 0,
+        "nan": "class",
+        "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+      },
+      "bwork": {
+        "kind": "exact",
+        "value": 0,
+        "nan": "class",
+        "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+      },
+      "fwork": {
+        "kind": "exact",
+        "value": 0,
+        "nan": "class",
+        "reason": "Bit-equal to the C function at -O0 and -O2; same operations in the same order. NaNs compare as a class."
+      }
+    }
+  }
+}

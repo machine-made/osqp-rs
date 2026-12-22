@@ -1,0 +1,127 @@
+{
+  "cases": 336,
+  "builds": [
+    "-O0 -ffp-contract=off",
+    "-O2 -ffp-contract=off"
+  ],
+  "rule": "NaNs compare as a class; every other value and integer is exact.",
+  "routines": {
+    "csc_is_eq": {
+      "cases": 336,
+      "values": 336,
+      "nan_only_differences": 0,
+      "failures": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0
+    },
+    "csc_cumsum": {
+      "cases": 336,
+      "values": 19944,
+      "nan_only_differences": 0,
+      "failures": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0
+    },
+    "csc_submatrix_byrows": {
+      "cases": 336,
+      "values": 34510,
+      "nan_only_differences": 0,
+      "failures": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0
+    },
+    "csc_extract_diag": {
+      "cases": 336,
+      "values": 9636,
+      "nan_only_differences": 0,
+      "failures": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0
+    },
+    "csc_pinv": {
+      "cases": 336,
+      "values": 7680,
+      "nan_only_differences": 0,
+      "failures": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0
+    },
+    "csc_symperm": {
+      "cases": 336,
+      "values": 317001,
+      "nan_only_differences": 0,
+      "failures": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0
+    },
+    "csc_copy": {
+      "cases": 336,
+      "values": 214880,
+      "nan_only_differences": 0,
+      "failures": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0
+    },
+    "csc_to_dns": {
+      "cases": 336,
+      "values": 144229,
+      "nan_only_differences": 0,
+      "failures": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0
+    },
+    "csc_done": {
+      "cases": 336,
+      "values": 192795,
+      "nan_only_differences": 0,
+      "failures": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0
+    },
+    "form_KKT": {
+      "cases": 336,
+      "values": 397037,
+      "nan_only_differences": 0,
+      "failures": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0
+    },
+    "update_KKT_P": {
+      "cases": 336,
+      "values": 273319,
+      "nan_only_differences": 0,
+      "failures": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0
+    },
+    "update_KKT_A": {
+      "cases": 336,
+      "values": 273319,
+      "nan_only_differences": 0,
+      "failures": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0
+    },
+    "update_KKT_param2": {
+      "cases": 336,
+      "values": 273319,
+      "nan_only_differences": 0,
+      "failures": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "routines": {
+    "csc_copy": {
+      "builds": 2,
+      "cases": 336,
+      "failures": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "max_ulp": 0,
+      "values": 429760
+    },
+    "csc_cumsum": {
+      "builds": 2,
+      "cases": 336,
+      "failures": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "max_ulp": 0,
+      "values": 39888
+    },
+    "csc_done": {
+      "builds": 2,
+      "cases": 336,
+      "failures": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "max_ulp": 0,
+      "values": 385590
+    },
+    "csc_extract_diag": {
+      "builds": 2,
+      "cases": 336,
+      "failures": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "max_ulp": 0,
+      "values": 19272
+    },
+    "csc_is_eq": {
+      "builds": 2,
+      "cases": 336,
+      "failures": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "max_ulp": 0,
+      "values": 672
+    },
+    "csc_pinv": {
+      "builds": 2,
+      "cases": 336,
+      "failures": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "max_ulp": 0,
+      "values": 15360
+    },
+    "csc_submatrix_byrows": {
+      "builds": 2,
+      "cases": 336,
+      "failures": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "max_ulp": 0,
+      "values": 69020
+    },
+    "csc_symperm": {
+      "builds": 2,
+      "cases": 336,
+      "failures": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "max_ulp": 0,
+      "values": 634002
+    },
+    "csc_to_dns": {
+      "builds": 2,
+      "cases": 336,
+      "failures": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "max_ulp": 0,
+      "values": 288458
+    },
+    "form_KKT": {
+      "builds": 2,
+      "cases": 336,
+      "failures": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "max_ulp": 0,
+      "values": 794074
+    },
+    "update_KKT_A": {
+      "builds": 2,
+      "cases": 336,
+      "failures": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "max_ulp": 0,
+      "values": 546638
+    },
+    "update_KKT_P": {
+      "builds": 2,
+      "cases": 336,
+      "failures": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "max_ulp": 0,
+      "values": 546638
+    },
+    "update_KKT_param2": {
+      "builds": 2,
+      "cases": 336,
+      "failures": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "max_ulp": 0,
+      "values": 546638
+    }
+  },
+  "inputs_sha256": {
+    "manifest": "de03a124d085cf159ba5bab83f6b640284c28ea190478e3c7b8bc7cdb24ad625",
+    "spread": "9b2be0bda4b1b32f8cb491122b40c37451458899584b6bea07da69a95cf7c0e5",
+    "tolerances": "a44e1a112349ffb4bb7188fe16cefa79a3cb0b23fec55ccd104150a103bc3acd"
+  }
+}

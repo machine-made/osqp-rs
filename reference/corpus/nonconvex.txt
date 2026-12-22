@@ -1,0 +1,12 @@
+OSQP_REFERENCE_V1
+1 0
+P 1
+0 0 -0.01
+q 1
+A 0
+l 
+u 
+settings 3
+max_iter 10000
+scaling 0
+sigma 1

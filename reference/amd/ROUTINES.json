@@ -1,0 +1,148 @@
+{
+  "routines": [
+    {
+      "c_function": "amd_l_order",
+      "rust_name": "order",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/amd_order.c",
+      "rust_file": "src/amd/order.rs",
+      "first_corpus_calls": 398
+    },
+    {
+      "c_function": "amd_l1",
+      "rust_name": "one",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/amd_1.c",
+      "rust_file": "src/amd/1.rs",
+      "first_corpus_calls": 398
+    },
+    {
+      "c_function": "amd_l2",
+      "rust_name": "two",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/amd_2.c",
+      "rust_file": "src/amd/2.rs",
+      "first_corpus_calls": 398
+    },
+    {
+      "c_function": "amd_l_aat",
+      "rust_name": "aat",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/amd_aat.c",
+      "rust_file": "src/amd/aat.rs",
+      "first_corpus_calls": 398
+    },
+    {
+      "c_function": "amd_l_postorder",
+      "rust_name": "postorder",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/amd_postorder.c",
+      "rust_file": "src/amd/postorder.rs",
+      "first_corpus_calls": 398
+    },
+    {
+      "c_function": "amd_l_post_tree",
+      "rust_name": "post_tree",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/amd_post_tree.c",
+      "rust_file": "src/amd/post_tree.rs",
+      "first_corpus_calls": 860
+    },
+    {
+      "c_function": "amd_l_valid",
+      "rust_name": "valid",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/amd_valid.c",
+      "rust_file": "src/amd/valid.rs",
+      "first_corpus_calls": 398
+    },
+    {
+      "c_function": "amd_l_preprocess",
+      "rust_name": "preprocess",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/amd_preprocess.c",
+      "rust_file": "src/amd/preprocess.rs",
+      "first_corpus_calls": 0
+    },
+    {
+      "c_function": "amd_l_defaults",
+      "rust_name": "defaults",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/amd_defaults.c",
+      "rust_file": "src/amd/defaults.rs",
+      "first_corpus_calls": 0
+    }
+  ],
+  "static_helpers": [
+    {
+      "c_function": "clear_flag",
+      "rust_name": "clear_flag",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/amd_2.c",
+      "rust_file": "src/amd/2.rs",
+      "tested_through": "amd_l2"
+    }
+  ],
+  "out_of_scope": [
+    {
+      "c_function": "SuiteSparse_divcomplex",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/SuiteSparse_config.c",
+      "first_corpus_calls": 0,
+      "reason": "C allocation, clock, complex arithmetic, version, and print helpers have no ordering output in Rust."
+    },
+    {
+      "c_function": "SuiteSparse_free",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/SuiteSparse_config.c",
+      "first_corpus_calls": 1990,
+      "reason": "C allocation, clock, complex arithmetic, version, and print helpers have no ordering output in Rust."
+    },
+    {
+      "c_function": "SuiteSparse_hypot",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/SuiteSparse_config.c",
+      "first_corpus_calls": 0,
+      "reason": "C allocation, clock, complex arithmetic, version, and print helpers have no ordering output in Rust."
+    },
+    {
+      "c_function": "SuiteSparse_malloc",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/SuiteSparse_config.c",
+      "first_corpus_calls": 1194,
+      "reason": "C allocation, clock, complex arithmetic, version, and print helpers have no ordering output in Rust."
+    },
+    {
+      "c_function": "SuiteSparse_realloc",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/SuiteSparse_config.c",
+      "first_corpus_calls": 0,
+      "reason": "C allocation, clock, complex arithmetic, version, and print helpers have no ordering output in Rust."
+    },
+    {
+      "c_function": "SuiteSparse_tic",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/SuiteSparse_config.c",
+      "first_corpus_calls": 0,
+      "reason": "C allocation, clock, complex arithmetic, version, and print helpers have no ordering output in Rust."
+    },
+    {
+      "c_function": "SuiteSparse_time",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/SuiteSparse_config.c",
+      "first_corpus_calls": 0,
+      "reason": "C allocation, clock, complex arithmetic, version, and print helpers have no ordering output in Rust."
+    },
+    {
+      "c_function": "SuiteSparse_toc",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/SuiteSparse_config.c",
+      "first_corpus_calls": 0,
+      "reason": "C allocation, clock, complex arithmetic, version, and print helpers have no ordering output in Rust."
+    },
+    {
+      "c_function": "SuiteSparse_version",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/SuiteSparse_config.c",
+      "first_corpus_calls": 0,
+      "reason": "C allocation, clock, complex arithmetic, version, and print helpers have no ordering output in Rust."
+    },
+    {
+      "c_function": "amd_l_control",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/amd_control.c",
+      "first_corpus_calls": 0,
+      "reason": "C allocation, clock, complex arithmetic, version, and print helpers have no ordering output in Rust."
+    },
+    {
+      "c_function": "amd_l_info",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/amd_info.c",
+      "first_corpus_calls": 0,
+      "reason": "C allocation, clock, complex arithmetic, version, and print helpers have no ordering output in Rust."
+    },
+    {
+      "c_function": "amd_l_order allocation failure exits",
+      "reason": "Only a failed C allocation reaches these exits. Checked size overflow has a typed Rust error; allocator exhaustion has no Rust counterpart."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "version": "AMD 2.4.6 in OSQP 1.0.0",
+  "compiler": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "flags": [
+    "-O0 -ffp-contract=off",
+    "-O2 -ffp-contract=off"
+  ],
+  "types": [
+    "long long",
+    "double"
+  ],
+  "source_sha256": {
+    "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/SuiteSparse_config.c": "c877594d2af178b8541d93e41d76e4584dc4a8e32d6a6df5ee7d3cef66509f04",
+    "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/amd_1.c": "246798ba429d0b5474cf98e7104e1d77b4cf671d55c5e09255b1c30b04b39dcc",
+    "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/amd_2.c": "1ddcbf2540171b669caf8af08b51ab0675f67db4844e654d906da2e7ee78cb65",
+    "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/amd_aat.c": "823b15833e913af293c0b059f7bf5174b387f77699253ce0a0ff92a281e4fb2c",
+    "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/amd_defaults.c": "0c8c7acfddaaa6a1c1bfc1a50e6b79fce07be1fbb6269e3de181d55fa51ee008",
+    "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/amd_order.c": "c8e733de701400d4afbf610cc17247fa3144249c4a0d7511d05c4333c5380918",
+    "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/amd_post_tree.c": "f97d516d22e20ea6e81d3a1a4dfd04f8ad38a5e434657620a1b2ff89c34ebb87",
+    "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/amd_postorder.c": "49e2ec4776e8638a07c3504fcafac8b28cf4b6773d80ffe198f0976ce14e93d6",
+    "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/amd_preprocess.c": "e7022d7a1ff673e8d7e0c8325a916f1c8205653e9b1b8ecc79112c27bf44ff75",
+    "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/src/amd_valid.c": "45bb926b9fbdffd3bf6712d48be030c3fad160d58cf15b25fc63f4b8806a739c",
+    "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/include/amd.h": "1827e1b5cb989e6dda7869b8425e54c5a61b8579a92dc0dcc6386a9b6fd51113",
+    "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/include/amd_internal.h": "8a1a5353b07b7ba4243ad9a85d86c2d7c2f75c0c2a9c6ce70d7e2675fc983cd2",
+    "vendor/osqp/algebra/_common/lin_sys/qdldl/amd/include/SuiteSparse_config.h": "1a1b2e03082f624cbf1664763b584b9a450befa4e944d72455072adacd023acb",
+    "scripts/gen_amd_cases.py": "30132c6b900d176e89501d3df6abcfb2197e2461b7f85d0ad0ad59996c07aebc",
+    "scripts/check_qdldl.py": "9c6c5b1a73764114a64458565e6e36611f9ef2e339a8d65ea1c7a72db643b390"
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "routines": [
+    {
+      "c_function": "init_linsys_solver_qdldl",
+      "rust_name": "new",
+      "rust_file": "src/linsys.rs",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/qdldl_interface.c",
+      "first_corpus_calls": 398
+    },
+    {
+      "c_function": "solve_linsys_qdldl",
+      "rust_name": "solve",
+      "rust_file": "src/linsys.rs",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/qdldl_interface.c",
+      "first_corpus_calls": 23513
+    },
+    {
+      "c_function": "update_linsys_solver_matrices_qdldl",
+      "rust_name": "update_matrices",
+      "rust_file": "src/linsys.rs",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/qdldl_interface.c",
+      "first_corpus_calls": 13
+    },
+    {
+      "c_function": "update_linsys_solver_rho_vec_qdldl",
+      "rust_name": "update_rho_vec",
+      "rust_file": "src/linsys.rs",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/qdldl_interface.c",
+      "first_corpus_calls": 62
+    },
+    {
+      "c_function": "update_settings_linsys_solver_qdldl",
+      "rust_name": "update_settings",
+      "rust_file": "src/linsys.rs",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/qdldl_interface.c",
+      "first_corpus_calls": 5
+    },
+    {
+      "c_function": "warm_start_linsys_solver_qdldl",
+      "rust_name": "warm_start",
+      "rust_file": "src/linsys.rs",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/qdldl_interface.c",
+      "first_corpus_calls": 594
+    },
+    {
+      "c_function": "LDL_factor",
+      "rust_name": "ldl_factor",
+      "rust_file": "src/linsys.rs",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/qdldl_interface.c",
+      "first_corpus_calls": 398
+    },
+    {
+      "c_function": "permute_KKT",
+      "rust_name": "permute_kkt",
+      "rust_file": "src/linsys.rs",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/qdldl_interface.c",
+      "first_corpus_calls": 398
+    },
+    {
+      "c_function": "LDLSolve",
+      "rust_name": "ldl_solve",
+      "rust_file": "src/linsys.rs",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/qdldl_interface.c",
+      "first_corpus_calls": 23513
+    }
+  ],
+  "out_of_scope": [
+    {
+      "c_function": "_adj_assemble_csc",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/qdldl_interface.c",
+      "first_corpus_calls": 0,
+      "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+    },
+    {
+      "c_function": "_adj_perturb",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/qdldl_interface.c",
+      "first_corpus_calls": 0,
+      "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+    },
+    {
+      "c_function": "_backshift_colptrs",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/qdldl_interface.c",
+      "first_corpus_calls": 0,
+      "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+    },
+    {
+      "c_function": "_colcount_block",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/qdldl_interface.c",
+      "first_corpus_calls": 0,
+      "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+    },
+    {
+      "c_function": "_colcount_diag",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/qdldl_interface.c",
+      "first_corpus_calls": 0,
+      "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+    },
+    {
+      "c_function": "_colcount_to_colptr",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/qdldl_interface.c",
+      "first_corpus_calls": 0,
+      "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+    },
+    {
+      "c_function": "_fill_block",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/qdldl_interface.c",
+      "first_corpus_calls": 0,
+      "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+    },
+    {
+      "c_function": "_fill_diag_values",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/qdldl_interface.c",
+      "first_corpus_calls": 0,
+      "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+    },
+    {
+      "c_function": "adjoint_derivative_qdldl",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/qdldl_interface.c",
+      "first_corpus_calls": 0,
+      "reason": "The adjoint derivative is never called. Rust has no adjoint derivative."
+    },
+    {
+      "c_function": "free_linsys_solver_qdldl",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/qdldl_interface.c",
+      "first_corpus_calls": 398,
+      "reason": "Rust drops the solver. The C function only releases memory.",
+      "rust_name": "Drop"
+    },
+    {
+      "c_function": "name_qdldl",
+      "c_file": "vendor/osqp/algebra/_common/lin_sys/qdldl/qdldl_interface.c",
+      "first_corpus_calls": 0,
+      "reason": "The solver name is never called. Rust keeps no name string."
+    },
+    {
+      "c_function": "allocation_failure",
+      "reason": "A failed allocation has no Rust counterpart. Rust returns a typed error before the call."
+    }
+  ]
+}

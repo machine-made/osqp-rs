@@ -1,0 +1,14 @@
+OSQP_REFERENCE_V1
+1 0
+P 1
+0 0 1
+q -1
+A 0
+l 
+u 
+settings 0
+calls 4
+update_data_mat A 0
+update_data_vec l
+warm_start xy 1
+cold_start

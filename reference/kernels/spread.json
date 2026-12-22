@@ -1,0 +1,489 @@
+{
+  "builds": [
+    "-O0 -ffp-contract=off",
+    "-O2 -ffp-contract=off"
+  ],
+  "rule": "NaNs compare as a class; all other floats and integers compare bit for bit.",
+  "kernels": {
+    "csc_Atxpy": {
+      "cases": 32,
+      "values": 880,
+      "failures": 0,
+      "nan_only_differences": 228,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "csc_Axpy": {
+      "cases": 32,
+      "values": 888,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "csc_Axpy_sym_triu": {
+      "cases": 32,
+      "values": 880,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "csc_col_norm_inf": {
+      "cases": 32,
+      "values": 880,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "csc_lmult_diag": {
+      "cases": 32,
+      "values": 16367,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "csc_rmult_diag": {
+      "cases": 32,
+      "values": 16363,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "csc_row_norm_inf": {
+      "cases": 32,
+      "values": 888,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "csc_scale": {
+      "cases": 32,
+      "values": 16511,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "csc_update_values": {
+      "cases": 32,
+      "values": 16365,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "vec_set_scalar": {
+      "cases": 32,
+      "values": 880,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPMatrix_Atxpy": {
+      "cases": 32,
+      "values": 880,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPMatrix_Axpy": {
+      "cases": 32,
+      "values": 888,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPMatrix_col_norm_inf": {
+      "cases": 32,
+      "values": 880,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPMatrix_lmult_diag": {
+      "cases": 32,
+      "values": 8845,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPMatrix_mult_scalar": {
+      "cases": 32,
+      "values": 8848,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPMatrix_rmult_diag": {
+      "cases": 32,
+      "values": 8800,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPMatrix_row_norm_inf": {
+      "cases": 32,
+      "values": 888,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPMatrix_submatrix_byrows": {
+      "cases": 32,
+      "values": 18334,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPMatrix_update_values": {
+      "cases": 32,
+      "values": 8934,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPVectorf_add_scaled": {
+      "cases": 40,
+      "values": 1187,
+      "failures": 0,
+      "nan_only_differences": 1,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPVectorf_add_scaled3": {
+      "cases": 40,
+      "values": 1187,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPVectorf_all_leq": {
+      "cases": 32,
+      "values": 32,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPVectorf_copy": {
+      "cases": 32,
+      "values": 880,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPVectorf_dot_prod": {
+      "cases": 32,
+      "values": 32,
+      "failures": 0,
+      "nan_only_differences": 7,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPVectorf_dot_prod_signed": {
+      "cases": 32,
+      "values": 32,
+      "failures": 0,
+      "nan_only_differences": 7,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPVectorf_ew_bound_vec": {
+      "cases": 32,
+      "values": 880,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPVectorf_ew_bounds_type": {
+      "cases": 32,
+      "values": 912,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPVectorf_ew_max_vec": {
+      "cases": 32,
+      "values": 880,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPVectorf_ew_prod": {
+      "cases": 40,
+      "values": 1187,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPVectorf_ew_reciprocal": {
+      "cases": 32,
+      "values": 880,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPVectorf_ew_sqrt": {
+      "cases": 32,
+      "values": 880,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPVectorf_from_raw": {
+      "cases": 32,
+      "values": 880,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPVectorf_in_reccone": {
+      "cases": 32,
+      "values": 32,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPVectorf_minus": {
+      "cases": 40,
+      "values": 1187,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPVectorf_mult_scalar": {
+      "cases": 32,
+      "values": 880,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPVectorf_norm_1": {
+      "cases": 32,
+      "values": 32,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPVectorf_norm_inf": {
+      "cases": 32,
+      "values": 32,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPVectorf_plus": {
+      "cases": 40,
+      "values": 1187,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPVectorf_project_polar_reccone": {
+      "cases": 32,
+      "values": 880,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPVectorf_round_to_zero": {
+      "cases": 32,
+      "values": 880,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPVectorf_scaled_norm_inf": {
+      "cases": 32,
+      "values": 32,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPVectorf_set_scalar": {
+      "cases": 32,
+      "values": 880,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPVectorf_set_scalar_conditional": {
+      "cases": 32,
+      "values": 880,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPVectorf_set_scalar_if_gt": {
+      "cases": 32,
+      "values": 880,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPVectorf_set_scalar_if_lt": {
+      "cases": 32,
+      "values": 880,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPVectorf_to_raw": {
+      "cases": 32,
+      "values": 880,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPVectori_from_raw": {
+      "cases": 32,
+      "values": 880,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    },
+    "OSQPVectori_to_raw": {
+      "cases": 32,
+      "values": 880,
+      "failures": 0,
+      "nan_only_differences": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0,
+      "tolerance": "exact bits and integers; NaNs compare as a class"
+    }
+  }
+}

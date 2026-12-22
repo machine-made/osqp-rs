@@ -1,0 +1,91 @@
+{
+  "cases": 486,
+  "builds": [
+    "-O0 -ffp-contract=off",
+    "-O2 -ffp-contract=off"
+  ],
+  "rule": "NaNs compare as a class; every other value and integer is exact.",
+  "routines": {
+    "init_linsys_solver_qdldl": {
+      "cases": 486,
+      "values": 1069735,
+      "nan_only_differences": 0,
+      "failures": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0
+    },
+    "solve_linsys_qdldl": {
+      "cases": 484,
+      "values": 934519,
+      "nan_only_differences": 0,
+      "failures": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0
+    },
+    "update_linsys_solver_matrices_qdldl": {
+      "cases": 193,
+      "values": 663020,
+      "nan_only_differences": 0,
+      "failures": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0
+    },
+    "update_linsys_solver_rho_vec_qdldl": {
+      "cases": 145,
+      "values": 423560,
+      "nan_only_differences": 0,
+      "failures": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0
+    },
+    "update_settings_linsys_solver_qdldl": {
+      "cases": 480,
+      "values": 911736,
+      "nan_only_differences": 0,
+      "failures": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0
+    },
+    "warm_start_linsys_solver_qdldl": {
+      "cases": 480,
+      "values": 911736,
+      "nan_only_differences": 0,
+      "failures": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0
+    },
+    "LDL_factor": {
+      "cases": 486,
+      "values": 1069735,
+      "nan_only_differences": 0,
+      "failures": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0
+    },
+    "permute_KKT": {
+      "cases": 486,
+      "values": 1069735,
+      "nan_only_differences": 0,
+      "failures": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0
+    },
+    "LDLSolve": {
+      "cases": 484,
+      "values": 934519,
+      "nan_only_differences": 0,
+      "failures": 0,
+      "max_ulp": 0,
+      "max_absolute_error": 0,
+      "max_relative_error": 0
+    }
+  }
+}

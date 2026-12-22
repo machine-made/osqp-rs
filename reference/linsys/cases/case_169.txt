@@ -1,0 +1,18 @@
+5 8
+0x1.0c6f7a0b5ed8dp-20 0x1.0000000000000p+0
+1 0
+5 5
+0 1 2 3 4 5
+0 1 2 3 4
+0x1.72f333f4dbc21p+1 0x1.c8ea9de0f0bd8p+0 0x1.747481dbbbbfep+1 0x1.ce7fead22f7fep+0 0x1.081c15ce2c1f9p+2
+0 1 2 3 4 5
+0 0 0 0 0
+0x1.f20e67fef13bep-2 -0x1.3c86e2e1c15d6p-2 0x1.a1699e9e6ab82p-2 0x1.addced5d82af8p-3 -0x1.d4ca49bf49fecp-3
+3
+solve
+1
+0x0.0p+0 0x0.0p+0 0x0.0p+0 0x0.0p+0 0x0.0p+0 0x0.0p+0 0x0.0p+0 0x0.0p+0 0x0.0p+0 0x0.0p+0 0x0.0p+0 0x0.0p+0 0x0.0p+0
+warm_start
+-0x1.958e3648c24c0p-1 0x1.713d04cea4ca8p-1 0x1.c09728e3ada30p-3 0x1.e935e80e9f9a0p-4 -0x1.112e93609cfb4p-2
+update_settings
+0x1.0c6f7a0b5ed8dp-20 0x1.0000000000000p+0
