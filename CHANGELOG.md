@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Added `Problem::from_entries`, `CscMatrix::from_entries` and `Solver::update_bounds`: matrix entries in any order, P from either triangle or both, and infinite bounds for "no bound"
 - Added `Solver::solve_with`, which calls a monitor after each iteration, so a caller can show progress or stop at a deadline and keep the answer so far
 - Removed the hosted workflows and the update bot settings, and added `scripts/check.sh` and `scripts/secret_scan.sh`, which run the checks on a local machine
 - Fixed the AMD and linear-system reference checks on machines without the optional `jobscope` wrapper, and made the AMD trace check read `OSQP_REFERENCE_BUILD_ROOT`

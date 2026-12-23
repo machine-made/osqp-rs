@@ -1,5 +1,7 @@
 // SPDX-License-Identifier: Apache-2.0
-use crate::{Error, Settings, SettingsValues, Solver, SolverError, csc_math, vector};
+use crate::{
+    Error, Settings, SettingsValues, Solver, SolverError, csc_math, problem::open_bounds, vector,
+};
 use crate::{
     admm::{RHO_MAX, RHO_MIN, Work},
     linsys::MatrixUpdate,
@@ -180,6 +182,26 @@ impl Solver {
         }
         self.reset_update_info();
         penalty_result
+    }
+
+    /// Replace both bounds in original units. An infinite bound means no bound.
+    ///
+    /// # Errors
+    /// The same as [`Solver::update_data_vec`]. A lower bound of plus infinity or an
+    /// upper bound of minus infinity is rejected.
+    ///
+    /// ```
+    /// # use osqp::Problem;
+    /// # let problem = Problem::from_entries(
+    /// #     &[(0, 0, 1.0)], vec![1.0], &[(0, 0, 1.0)], vec![1.0], vec![f64::INFINITY])?;
+    /// let mut solver = osqp::setup(problem, osqp::Settings::default())?;
+    /// solver.update_bounds(&[f64::NEG_INFINITY], &[-3.0])?;
+    /// # Ok::<(), Box<dyn std::error::Error>>(())
+    /// ```
+    pub fn update_bounds(&mut self, lower: &[f64], upper: &[f64]) -> Result<(), Error> {
+        let lower = open_bounds(lower.to_vec(), f64::NEG_INFINITY);
+        let upper = open_bounds(upper.to_vec(), f64::INFINITY);
+        self.update_data_vec(None, Some(&lower), Some(&upper))
     }
 
     fn refresh_constraint_penalties(&mut self) -> Result<(), Error> {

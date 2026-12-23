@@ -216,6 +216,50 @@ impl CscMatrix {
         )
     }
 
+    /// Build CSC from entries in any order. Entries at the same place are added,
+    /// in the given order.
+    ///
+    /// With `Triangle::Upper` the entries describe a symmetric matrix. Give the upper
+    /// triangle, the lower triangle, or both. Where both hold an entry, the two values
+    /// must be equal. Only the upper triangle is stored.
+    ///
+    /// Equal means equal to the last bit, except that 0.0 equals -0.0. A computed matrix,
+    /// such as a product F'F, can miss that by rounding. Give one triangle of it.
+    ///
+    /// # Errors
+    /// Returns an error for invalid dimensions, indices, or values, for a sum that is
+    /// not finite, and for two unequal values in a symmetric matrix.
+    ///
+    /// ```
+    /// use osqp::{CscMatrix, Triangle};
+    /// let both = [(1, 1, 2.0), (0, 1, 1.0), (0, 0, 3.0), (1, 0, 1.0), (0, 0, 1.0)];
+    /// let p = CscMatrix::from_entries(2, 2, &both, Triangle::Upper)?;
+    /// assert_eq!(p.to_triplets(), [(0, 0, 4.0), (0, 1, 1.0), (1, 1, 2.0)]);
+    /// # Ok::<(), osqp::Error>(())
+    /// ```
+    pub fn from_entries(
+        rows: usize,
+        cols: usize,
+        entries: &[Triplet],
+        triangle: Triangle,
+    ) -> Result<Self, Error> {
+        if triangle == Triangle::Upper && rows != cols {
+            return Err(Error::Shape {
+                detail: "P is not square",
+            });
+        }
+        // Check before mirroring, which keeps one value of a pair. A comparison with NaN
+        // is false, so a NaN in the lower triangle would otherwise be lost.
+        if entries.iter().any(|entry| !entry.2.is_finite()) {
+            return Err(Error::NonFinite { field: "matrix" });
+        }
+        let mut stored = add_duplicates(entries.to_vec());
+        if triangle == Triangle::Upper {
+            stored = keep_upper(stored)?;
+        }
+        Self::from_triplets(rows, cols, &stored, triangle)
+    }
+
     /// Return triplets in the original column then row order.
     ///
     /// ```
@@ -319,6 +363,40 @@ impl CscMatrix {
     pub fn triangle(&self) -> Triangle {
         self.triangle
     }
+}
+
+// Sort by column then row. The sort is stable, so equal places add in the given order.
+fn add_duplicates(mut entries: Vec<Triplet>) -> Vec<Triplet> {
+    entries.sort_by_key(|&(row, col, _)| (col, row));
+    let mut unique: Vec<Triplet> = Vec::with_capacity(entries.len());
+    for (row, col, value) in entries {
+        match unique.last_mut() {
+            Some(last) if (last.0, last.1) == (row, col) => last.2 += value,
+            _ => unique.push((row, col, value)),
+        }
+    }
+    unique
+}
+
+// Mirror the lower triangle of a symmetric matrix. Every place occurs once in the input.
+fn keep_upper(entries: Vec<Triplet>) -> Result<Vec<Triplet>, Error> {
+    let (mut upper, lower): (Vec<Triplet>, Vec<Triplet>) =
+        entries.into_iter().partition(|&(row, col, _)| row <= col);
+    upper.extend(lower.into_iter().map(|(row, col, value)| (col, row, value)));
+    upper.sort_by_key(|&(row, col, _)| (col, row));
+    // The sort is stable, so the value from the upper triangle comes first and stays.
+    let mut unique: Vec<Triplet> = Vec::with_capacity(upper.len());
+    for (row, col, value) in upper {
+        match unique.last() {
+            Some(last) if (last.0, last.1) == (row, col) => {
+                if (last.2 - value).abs() > 0.0 {
+                    return Err(Error::Asymmetric { row, col });
+                }
+            }
+            _ => unique.push((row, col, value)),
+        }
+    }
+    Ok(unique)
 }
 
 fn add_next(col_ptr: &mut [usize], col: usize, add: usize) -> Result<(), Error> {

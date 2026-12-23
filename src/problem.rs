@@ -5,7 +5,7 @@
 )]
 use std::{path::Path, str::FromStr};
 
-use crate::{CscMatrix, Error, SettingsValues, Triangle};
+use crate::{CscMatrix, Error, SettingsValues, Triangle, Triplet, scaling::INFINITY};
 
 /// A validated quadratic program with immutable problem data.
 ///
@@ -79,6 +79,55 @@ impl Problem {
         }
         Ok(Self { p, q, a, l, u })
     }
+    /// Build a problem from plain data.
+    ///
+    /// It gives the same problem as [`Problem::new`], with fewer rules for the caller:
+    ///
+    /// - Matrix entries can have any order. Entries at the same place are added.
+    /// - `p` can hold the upper triangle, the lower triangle, or both.
+    /// - An infinite bound means no bound. It is stored as 1e30, the value OSQP uses.
+    ///
+    /// The lengths of `q` and `l` set the number of variables and constraints.
+    ///
+    /// # Errors
+    /// Returns an error for a wrong length or index, for a P that is not symmetric, for
+    /// NaN, for an infinite cost or matrix value, and for a lower bound above its upper
+    /// bound. A lower bound of plus infinity or an upper bound of minus infinity is
+    /// rejected.
+    ///
+    /// ```
+    /// use osqp::{Problem, Settings, setup};
+    /// // Minimize x0^2 + x1^2 - 4 x1 subject to x0 + x1 <= 1.
+    /// let problem = Problem::from_entries(
+    ///     &[(1, 1, 2.0), (0, 0, 2.0)],
+    ///     vec![0.0, -4.0],
+    ///     &[(0, 1, 1.0), (0, 0, 1.0)],
+    ///     vec![f64::NEG_INFINITY],
+    ///     vec![1.0],
+    /// )?;
+    /// let mut solver = setup(problem, Settings::default())?;
+    /// solver.solve()?;
+    /// let x = solver.get_solution()?.x.ok_or("no answer")?;
+    /// assert!((x[0] + 0.5).abs() < 1e-2 && (x[1] - 1.5).abs() < 1e-2);
+    /// # Ok::<(), Box<dyn std::error::Error>>(())
+    /// ```
+    pub fn from_entries(
+        p: &[Triplet],
+        q: Vec<f64>,
+        a: &[Triplet],
+        l: Vec<f64>,
+        u: Vec<f64>,
+    ) -> Result<Self, Error> {
+        let (n, m) = (q.len(), l.len());
+        Self::new(
+            CscMatrix::from_entries(n, n, p, Triangle::Upper)?,
+            q,
+            CscMatrix::from_entries(m, n, a, Triangle::Full)?,
+            open_bounds(l, f64::NEG_INFINITY),
+            open_bounds(u, f64::INFINITY),
+        )
+    }
+
     /// Number of variables.
     ///
     /// ```
@@ -175,6 +224,17 @@ impl Problem {
     pub fn u(&self) -> &[f64] {
         &self.u
     }
+}
+
+/// Store the infinity that means "no bound" as 1e30 with the same sign.
+/// Any other value stays, so that the caller's checks can reject it.
+pub(crate) fn open_bounds(mut bounds: Vec<f64>, open: f64) -> Vec<f64> {
+    for bound in &mut bounds {
+        if bound.to_bits() == open.to_bits() {
+            *bound = INFINITY.copysign(open);
+        }
+    }
+    bounds
 }
 
 /// A vector selected by a reference update call.

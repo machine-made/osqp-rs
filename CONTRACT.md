@@ -91,6 +91,15 @@ and stored zeros. Empty A and empty columns are valid; n must be positive.
 
 `Problem::new(p, q, a, l, u)` checks P shape n by n, A shape m by n,
 q length n, bounds length m, and l <= u. It does not prove convexity.
+
+`Problem::from_entries(p, q, a, l, u)` is not in C. It builds the same problem
+from plain data. Entries can have any order, and entries at one place are added
+in the given order. P can hold either triangle or both; two unequal values for
+one pair are rejected. A lower bound of minus infinity and an upper bound of plus
+infinity are stored as -1e30 and 1e30. `CscMatrix::from_entries` builds one
+matrix by the same rules, and `Solver::update_bounds` reads infinite bounds the
+same way. `Problem::new` and `update_data_vec` still reject infinite values.
+
 `read_case(path) -> Result<Case, Error>` reads the driver format, including
 call lines, and keeps raw settings and bounds for rejected reference cases.
 `Case::problem()` and `Settings::new(case.settings.clone())` validate those
@@ -98,7 +107,7 @@ inputs separately. The loader checks labels, finite values, entry order,
 counts, complete call lines, and unchanged matrix update patterns.
 
 Typed errors distinguish I/O, format, size, column pointers, index-count
-overflow, row range, entry order, lower triangle, bounds, nonfinite values,
+overflow, row range, entry order, lower triangle, asymmetry, bounds, nonfinite values,
 settings, and status.
 Each error states the fault and a corrective action. The bounds error
 includes the original diagnostic stem, `Lower bound at index ... is greater

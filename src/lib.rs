@@ -6,7 +6,8 @@
 //! positive semidefinite and stored as its upper triangle. [`setup`] checks the
 //! data and factors the KKT matrix. [`Solver::solve`] runs the ADMM iteration of
 //! the direct solver. [`Solver::get_solution`] returns x and y, or an
-//! infeasibility certificate. Updates, warm starts, cold starts, and polishing are
+//! infeasibility certificate. [`Problem::from_entries`] takes matrix entries in any
+//! order and infinite bounds. Updates, warm starts, cold starts, and polishing are
 //! methods and settings of [`Solver`].
 //!
 //! ```

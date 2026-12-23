@@ -42,6 +42,16 @@ pub enum Error {
     /// P has a stored entry below its diagonal.
     #[error("P is not upper triangular; supply only its upper triangle")]
     LowerTriangle,
+    /// P has two different values for the same pair of variables.
+    #[error(
+        "P is not symmetric at row {row} and column {col}; supply equal values or one triangle"
+    )]
+    Asymmetric {
+        /// Row in the upper triangle.
+        row: usize,
+        /// Column in the upper triangle.
+        col: usize,
+    },
     /// A numeric input is not finite.
     #[error("Nonfinite value in {field}; supply finite input values")]
     NonFinite {
@@ -121,6 +131,7 @@ impl Error {
             | Self::IndexRange
             | Self::EntryOrder
             | Self::LowerTriangle
+            | Self::Asymmetric { .. }
             | Self::NonFinite { .. }
             | Self::Bounds { .. } => Some((1, "Problem data validation.")),
             Self::Io(_)
