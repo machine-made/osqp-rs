@@ -33,6 +33,7 @@ rust() {
     cargo deny check
     RUSTDOCFLAGS="-D warnings -D rustdoc::broken_intra_doc_links" \
         cargo doc --locked --workspace --no-deps --all-features
+    python3 scripts/test_check_rules.py
     python3 -I scripts/check_rules.py .
     python3 -I scripts/check_public_text.py
     python3 -I scripts/test_real_data_scripts.py
