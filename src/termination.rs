@@ -406,6 +406,46 @@ mod tests {
     }
 
     #[test]
+    fn duality_gap_strict_boundary() -> Result<(), SolverError> {
+        let problem = Problem::new(
+            CscMatrix::from_triplets(1, 1, &[(0, 0, 1.0)], Triangle::Upper)?,
+            vec![0.0],
+            CscMatrix::from_triplets(1, 1, &[(0, 0, 1.0)], Triangle::Full)?,
+            vec![-1.0],
+            vec![1.0],
+        )?;
+        let settings = Settings::new(crate::SettingsValues {
+            scaling: 0,
+            ..crate::SettingsValues::default()
+        })?;
+        let mut solver = setup(problem, settings)?;
+        // All cost terms are zero, so the tolerance is eps_abs.
+        let limit = solver.settings.eps_abs;
+        for (gap, solved) in [
+            (limit.next_down(), true),
+            (limit, false),
+            (limit.next_up(), false),
+        ] {
+            for gap in [gap, -gap] {
+                set_status(&mut solver.info, Status::Unsolved);
+                solver.info.prim_res = 0.0;
+                solver.info.dual_res = 0.0;
+                solver.work.scaled_dual_gap = gap;
+                let stop = check(
+                    &mut solver.work,
+                    &solver.data,
+                    &solver.scaling,
+                    &solver.settings,
+                    &mut solver.info,
+                    false,
+                )?;
+                assert_eq!(stop, solved, "gap {gap:e}");
+            }
+        }
+        Ok(())
+    }
+
+    #[test]
     fn residual_strict_boundary() -> Result<(), SolverError> {
         let problem = Problem::new(
             CscMatrix::from_triplets(1, 1, &[(0, 0, 1.0)], Triangle::Upper)?,
@@ -452,6 +492,40 @@ mod tests {
                     )?,
                     solved
                 );
+            }
+        }
+        Ok(())
+    }
+
+    #[test]
+    fn one_residual_above_infinity_means_divergence() -> Result<(), SolverError> {
+        let problem = Problem::new(
+            CscMatrix::from_triplets(1, 1, &[(0, 0, 1.0)], Triangle::Upper)?,
+            vec![0.0],
+            CscMatrix::from_triplets(1, 1, &[(0, 0, 1.0)], Triangle::Full)?,
+            vec![-1.0],
+            vec![1.0],
+        )?;
+        let mut solver = setup(problem, Settings::default())?;
+        for (residual, expected) in [
+            (INFINITY, Status::Unsolved),
+            (INFINITY.next_up(), Status::NonConvex),
+            (f64::INFINITY, Status::NonConvex),
+        ] {
+            for primal in [true, false] {
+                set_status(&mut solver.info, Status::Unsolved);
+                solver.info.prim_res = if primal { residual } else { 0.0 };
+                solver.info.dual_res = if primal { 0.0 } else { residual };
+                let stop = check(
+                    &mut solver.work,
+                    &solver.data,
+                    &solver.scaling,
+                    &solver.settings,
+                    &mut solver.info,
+                    false,
+                )?;
+                assert_eq!(solver.info.status_val, expected);
+                assert_eq!(stop, expected == Status::NonConvex);
             }
         }
         Ok(())

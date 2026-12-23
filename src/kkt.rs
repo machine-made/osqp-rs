@@ -670,3 +670,24 @@ pub(crate) fn write_param2(
     }
     Ok(())
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn assembly_rejects_each_wrong_value_count_alone() -> Result<(), Error> {
+        let p = CscMatrix::from_triplets(1, 1, &[(0, 0, 1.0)], Triangle::Upper)?;
+        let a = CscMatrix::from_triplets(1, 1, &[(0, 0, 1.0)], Triangle::Full)?;
+        for (p_values, a_values, accepted) in [
+            (&[1.0][..], &[1.0][..], true),
+            (&[1.0, 1.0], &[1.0], false),
+            (&[1.0], &[1.0, 1.0], false),
+        ] {
+            let block = |pattern, values| Block { pattern, values };
+            let result = assemble(block(&p, p_values), block(&a, a_values), 1.0, None, 1.0);
+            assert_eq!(result.is_ok(), accepted);
+        }
+        Ok(())
+    }
+}

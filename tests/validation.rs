@@ -244,3 +244,16 @@ fn parsing_is_bit_identical_across_threads() {
         }
     });
 }
+
+#[test]
+fn each_column_pointer_rule_rejects_alone() {
+    for (rule, cols, col_ptr) in [
+        ("length", 2, vec![0, 1]),
+        ("first", 1, vec![1, 1]),
+        ("last", 1, vec![0, 0]),
+        ("order", 2, vec![0, 2, 1]),
+    ] {
+        let result = CscMatrix::new(1, cols, col_ptr, vec![0], vec![1.0], Triangle::Full);
+        assert!(matches!(result, Err(Error::ColumnPointers)), "{rule}");
+    }
+}

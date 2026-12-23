@@ -536,3 +536,26 @@ fn thread_counts_keep_bits() {
         });
     }
 }
+
+#[test]
+fn update_rejects_each_difference_alone() {
+    let full = |rows, cols, entries: &[_]| {
+        CscMatrix::from_triplets(rows, cols, entries, Triangle::Full).unwrap()
+    };
+    let p = CscMatrix::from_triplets(2, 2, &[], Triangle::Upper).unwrap();
+    let a = full(2, 2, &[(0, 0, 1.0)]);
+    let mut k = kkt::form_kkt(&p, &a, 1.0, None, 1.0).unwrap();
+    let before: Vec<_> = k.values().iter().map(|v| v.to_bits()).collect();
+    for (what, matrix, values) in [
+        ("rows", full(3, 2, &[(0, 0, 1.0)]), vec![2.0]),
+        ("columns", full(2, 3, &[(0, 0, 1.0)]), vec![2.0]),
+        ("column pointers", full(2, 2, &[(0, 1, 1.0)]), vec![2.0]),
+        ("row index", full(2, 2, &[(1, 0, 1.0)]), vec![2.0]),
+        ("value count", a.clone(), vec![2.0, 2.0]),
+    ] {
+        let result = kkt::update_kkt_a(&mut k, &matrix, &values, None);
+        assert!(matches!(result, Err(osqp::Error::Shape { .. })), "{what}");
+    }
+    let after: Vec<_> = k.values().iter().map(|v| v.to_bits()).collect();
+    assert_eq!(before, after);
+}
