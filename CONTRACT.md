@@ -100,6 +100,18 @@ infinity are stored as -1e30 and 1e30. `CscMatrix::from_entries` builds one
 matrix by the same rules, and `Solver::update_bounds` reads infinite bounds the
 same way. `Problem::new` and `update_data_vec` still reject infinite values.
 
+`Problem::measure(x, y) -> Result<Accuracy, Error>` is not in C. It measures an
+answer from any solver on the original problem and shares no code with the solve.
+`primal` is the largest distance of an entry of Ax to its bounds, `dual` is the
+largest entry of |Px + q + A'y|, `gap` is |x'Px + q'x + u'max(y, 0) + l'min(y, 0)|,
+and `stray` is the largest multiplier of a missing bound. A bound of 1e26 or more
+in size counts as missing, as in the solver. `Accuracy::within(eps_abs, eps_rel)`
+compares each one with eps_abs + eps_rel times the largest term in its sum. It is
+false when any of these numbers is NaN or infinite. On the frozen cases it is true
+for all 252 answers that C calls solved, with the tolerances of the case, and false
+for all 14 that stop at the iteration limit. It does not test convexity, and it does
+not read infeasibility certificates.
+
 `read_case(path) -> Result<Case, Error>` reads the driver format, including
 call lines, and keeps raw settings and bounds for rejected reference cases.
 `Case::problem()` and `Settings::new(case.settings.clone())` validate those

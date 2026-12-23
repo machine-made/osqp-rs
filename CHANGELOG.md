@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Added `Problem::measure`, which measures an answer x, y on the original problem, apart from the solver, and `Accuracy::within`, which says if it meets given tolerances
 - Added `SolverOptions`, the settings with Rust types: switches are `bool`, an interval that can be off is an `Option`, and the rule for rho is the enum `AdaptiveRho`
 - Added `Problem::from_entries`, `CscMatrix::from_entries` and `Solver::update_bounds`: matrix entries in any order, P from either triangle or both, and infinite bounds for "no bound"
 - Added `Solver::solve_with`, which calls a monitor after each iteration, so a caller can show progress or stop at a deadline and keep the answer so far

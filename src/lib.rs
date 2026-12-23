@@ -8,8 +8,8 @@
 //! the direct solver. [`Solver::get_solution`] returns x and y, or an
 //! infeasibility certificate. [`Problem::from_entries`] takes matrix entries in any
 //! order and infinite bounds. [`SolverOptions`] holds the settings with Rust types.
-//! Updates, warm starts, cold starts, and polishing are methods and settings of
-//! [`Solver`].
+//! [`Problem::measure`] measures an answer apart from the solver. Updates, warm starts,
+//! cold starts, and polishing are methods and settings of [`Solver`].
 //!
 //! ```
 //! use osqp::{CscMatrix, Problem, Settings, SettingsValues, Status, Triangle, setup};
@@ -117,6 +117,7 @@
 //! # Ok::<(), osqp::Error>(())
 //! ```
 
+mod accuracy;
 mod admm;
 #[cfg(feature = "internals")]
 pub mod amd;
@@ -168,6 +169,7 @@ pub mod vector;
 #[doc(hidden)]
 pub(crate) mod vector;
 
+pub use accuracy::Accuracy;
 pub use csc::{CscMatrix, Triangle, Triplet};
 pub use error::Error;
 pub use info::Info;
