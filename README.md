@@ -310,6 +310,10 @@ Send changes as pull requests; [CONTRIBUTING.md](CONTRIBUTING.md) lists the
 gates. Report a vulnerability privately, as described in
 [SECURITY.md](SECURITY.md).
 
+## Other Rust ports
+
+[`minuit2-rs`](https://github.com/machine-made/minuit2-rs) (function minimization), [`libsvm-rs`](https://github.com/machine-made/libsvm-rs) (support vector machines), [`liblinear-rs`](https://github.com/machine-made/liblinear-rs) (large linear classifiers).
+
 ## Licence
 
 Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE). This port is a derived
