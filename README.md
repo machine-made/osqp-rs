@@ -9,6 +9,9 @@ Banjac, Paul Goulart and Stephen Boyd. This port is not affiliated with the OSQP
 project and not endorsed by it. For the original solver and its official
 interfaces, go to [osqp.org](https://osqp.org).
 
+**Live demo:** [Live racing line](https://live-racing-line.vercel.app). A race car plans its
+own line on real circuits, and this solver runs in your browser to compute it.
+
 The library has no C code, no unsafe code and no
 optional solver feature. The `internals` feature exposes parity hooks for tests and
 benchmarks; it is off by default.
