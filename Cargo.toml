@@ -45,6 +45,9 @@ serde_json = { version = "1", features = ["float_roundtrip"] }
 proptest = "1.12"
 # Time the public kernel paths against a recorded baseline.
 criterion = { version = "0.8", default-features = false, features = ["cargo_bench_support"] }
+# Count the memory allocations of a call. A counting allocator needs unsafe code,
+# which this crate does not have.
+allocation-counter = "0.8.1"
 
 [[bench]]
 name = "kernels"
