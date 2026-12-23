@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Added `SolverOptions`, the settings with Rust types: switches are `bool`, an interval that can be off is an `Option`, and the rule for rho is the enum `AdaptiveRho`
 - Added `Problem::from_entries`, `CscMatrix::from_entries` and `Solver::update_bounds`: matrix entries in any order, P from either triangle or both, and infinite bounds for "no bound"
 - Added `Solver::solve_with`, which calls a monitor after each iteration, so a caller can show progress or stop at a deadline and keep the answer so far
 - Removed the hosted workflows and the update bot settings, and added `scripts/check.sh` and `scripts/secret_scan.sh`, which run the checks on a local machine

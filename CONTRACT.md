@@ -207,6 +207,14 @@ All floating fields must be finite, as required by the reference driver.
 | delta | f64 | 1e-6 | > 0 |
 | polish_refine_iter | i64 | 3 | >= 0 |
 
+`SolverOptions` is not in C. It holds the settings that change a solve, with Rust
+types and the same defaults. `SolverOptions::settings()` applies the checks of
+`Settings::new`. `SettingsValues::from(&options)` gives the C form, also for
+`update_settings`. It has no field for device, linsys_solver, verbose,
+profiler_level, the cg fields, and time_limit, because they do not change a
+result of this port. `AdaptiveRho::Off`, `Iterations`, and `KktError` are the
+values 0, 1, and 3 of adaptive_rho. `None` as an interval is the value 0.
+
 The matching `Error::Setting { field, reason }` uses these C diagnostics:
 `linsys_solver not recognized`; `<field> must be either 0 or 1` for flags
 (warm_starting uses `warm_start`); `profiler_level must be either 0, 1 or 2`;

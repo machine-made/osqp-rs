@@ -7,8 +7,9 @@
 //! data and factors the KKT matrix. [`Solver::solve`] runs the ADMM iteration of
 //! the direct solver. [`Solver::get_solution`] returns x and y, or an
 //! infeasibility certificate. [`Problem::from_entries`] takes matrix entries in any
-//! order and infinite bounds. Updates, warm starts, cold starts, and polishing are
-//! methods and settings of [`Solver`].
+//! order and infinite bounds. [`SolverOptions`] holds the settings with Rust types.
+//! Updates, warm starts, cold starts, and polishing are methods and settings of
+//! [`Solver`].
 //!
 //! ```
 //! use osqp::{CscMatrix, Problem, Settings, SettingsValues, Status, Triangle, setup};
@@ -145,6 +146,7 @@ pub mod linsys;
 #[cfg(not(feature = "internals"))]
 #[doc(hidden)]
 pub(crate) mod linsys;
+mod options;
 mod polish;
 mod problem;
 mod progress;
@@ -169,6 +171,7 @@ pub(crate) mod vector;
 pub use csc::{CscMatrix, Triangle, Triplet};
 pub use error::Error;
 pub use info::Info;
+pub use options::{AdaptiveRho, SolverOptions};
 pub use problem::{Call, Case, MatrixTarget, Problem, VectorTarget, read_case};
 pub use progress::{Progress, StopReason};
 pub use settings::{Settings, SettingsValues};
